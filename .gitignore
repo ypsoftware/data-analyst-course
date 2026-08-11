@@ -1,0 +1,3 @@
+# Ignorar todo por defecto. Agregar archivos explicitamente con `git add -f` o
+# agregando excepciones (!archivo) aca.
+*
