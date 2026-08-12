@@ -4,6 +4,31 @@ Si las tablas dinámicas son la artillería pesada de Excel para analizar datos,
 
 En esta sección vas a aprender las fórmulas que un analista de datos usa todos los días. Las organicé en cinco familias: búsqueda y referencia, lógica, texto, fecha y agregación condicional. No pretendo que memorices la sintaxis de cada una — para eso está Google. Sí pretendo que sepas **qué existe** y **cuándo usarlo**. El resto es práctica.
 
+```mermaid
+mindmap
+  root((Fórmulas del<br/>analista en Excel))
+    Búsqueda y referencia
+      BUSCARX
+      INDICE + COINCIDIR
+      BUSCARV
+    Lógica
+      SI
+      Y / O
+      SI.ERROR
+    Texto
+      CONCAT
+      IZQUIERDA / DERECHA
+      ESPACIOS
+    Fecha y hora
+      HOY
+      DIAS.LAB
+      SIFECHA
+    Agregación condicional
+      SUMAR.SI.CONJUNTO
+      CONTAR.SI.CONJUNTO
+      PROMEDIO.SI.CONJUNTO
+```
+
 > ⬅ [Anterior: 13.1 Tablas dinámicas](01-tablas-dinamicas.md) &nbsp; | &nbsp; ▶ [Siguiente: 13.3 Limpieza de datos en Excel](03-limpieza-de-datos-en-excel.md)
 
 ---

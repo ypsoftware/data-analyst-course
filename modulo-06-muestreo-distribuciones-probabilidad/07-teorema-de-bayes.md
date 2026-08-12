@@ -193,6 +193,14 @@ print(f"P(fraude|marcada) = {p_fraude_posterior:.4f}")
 
 El teorema de Bayes formaliza el ciclo del método científico:
 
+```mermaid
+flowchart LR
+    PRIOR["🔵 Prior<br/>creencia inicial<br/>ej: P(fraude) = 2%"] --> EVID["🟡 Evidencia<br/>datos nuevos<br/>ej: transacción en país raro"]
+    EVID --> POST["🟢 Posterior<br/>creencia actualizada<br/>ej: P(fraude | evidencia) = 35%"]
+    POST -.->|"se convierte en<br/>el nuevo prior"| PRIOR2["🔵 Prior<br/>para la siguiente<br/>transacción"]
+    PRIOR2 --> EVID2["🟡 Nueva evidencia..."]
+```
+
 1. **Tenés una hipótesis** (prior).
 2. **Recolectás evidencia** (datos).
 3. **Actualizás tu creencia** (posterior), que se convierte en el nuevo prior para la próxima ronda.

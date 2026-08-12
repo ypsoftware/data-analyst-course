@@ -157,6 +157,16 @@ El problema no es tener intuición. El problema es confundirla con evidencia.
 
 ### El ciclo virtuoso: intuición → hipótesis → datos → conclusión
 
+```mermaid
+flowchart LR
+    A["🧠 Intuición<br/>'Creo que los clientes<br/>jóvenes compran más<br/>los fines de semana'"] --> B["📝 Hipótesis<br/>formulada de manera<br/>precisa y testeable"]
+    B --> C["📊 Datos<br/>validan o refutan<br/>la hipótesis"]
+    C --> D{"¿Resultado?"}
+    D -->|"✅ Confirmada"| E["🎯 Decisión informada<br/>actuar sobre la evidencia"]
+    D -->|"❌ Refutada"| F["📚 Aprendizaje<br/>refinar hipótesis<br/>y volver a probar"]
+    F --> B
+```
+
 1. **La intuición genera hipótesis.** Un gerente con 20 años en la industria nota que "los clientes que llaman a soporte en su primera semana después cancelan más". No tiene datos para probarlo — es una corazonada basada en experiencia.
 
 2. **Los datos ponen a prueba la hipótesis.** El analista formula la hipótesis de manera precisa: "los clientes que contactan a soporte dentro de los primeros 7 días desde el alta tienen una tasa de cancelación en los primeros 90 días significativamente mayor que los que no contactan a soporte". Luego la prueba: cruza fecha de primera llamada con fecha de cancelación, calcula tasas, verifica si la diferencia es estadísticamente relevante.

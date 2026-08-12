@@ -88,6 +88,16 @@ Tu muestra de n observaciones es lo mejor que tenés para estimar la población.
 
 > **Analogía:** tenés una bolsa con 100 bolitas de colores (tu muestra original). Metés la mano, sacás una, anotás el color, **la devolvés a la bolsa**, y repetís 100 veces. Esa es tu primera remuestra bootstrap. Hacés esto 1000 o 10 000 veces y calculás el estadístico (media, mediana, correlación...) en cada remuestra. La distribución de esos 10 000 estadísticos **es** tu distribución muestral estimada.
 
+```mermaid
+flowchart LR
+    M["📦 Muestra original<br/>n = 100"] --> R1["🔄 Remuestrear<br/>con reemplazo<br/>tamaño n"]
+    R1 --> E1["📐 Calcular<br/>estadístico (ej: media)"]
+    E1 --> R2["🔄 Repetir<br/>R = 1000 veces"]
+    R2 --> R1
+    E1 --> D["📊 Distribución bootstrap<br/>de las R estimaciones"]
+    D --> IC["🎯 IC 95%<br/>percentiles 2.5 y 97.5"]
+```
+
 ### Algoritmo del bootstrap para la media
 
 1. Tomá una muestra con reemplazo de tamaño n de tus datos originales.

@@ -12,6 +12,25 @@ Este capítulo recorre los siete errores más comunes — y más peligrosos — 
 
 ---
 
+```mermaid
+mindmap
+  root((Errores en<br/>regresión))
+    No linealidad
+      Antídoto: scatterplot
+    Correlación ≠ causalidad
+      Antídoto: experimento
+    Variable omitida
+      Antídoto: teoría + control
+    Multicolinealidad
+      Antídoto: VIF
+    Extrapolación
+      Antídoto: no predecir fuera de rango
+    Data mining / p-hacking
+      Antídoto: train/test split
+    Causalidad inversa
+      Antídoto: variable instrumental
+```
+
 ## Error 1: Usar regresión lineal con relaciones no lineales
 
 La regresión lineal supone que la relación entre X e Y es... bueno, lineal. Si la relación verdadera es curva, una recta va a describir mal los datos y tus conclusiones serán incorrectas.
@@ -95,7 +114,7 @@ Si el error 3 es poner pocas variables, el error 6 es el opuesto: meter **todas 
 
 **Solución:**
 - Especificá tu modelo **antes** de ver los datos, basándote en teoría y conocimiento del dominio.
-- Si explorás muchas variables, usá corrección por pruebas múltiples (Bonferroni, FDR) como viste en el Módulo 7.
+- Si explorás muchas variables, usá corrección por pruebas múltiples (Bonferroni, FDR) como viste en la [sección 7.4 (Pruebas múltiples)](../modulo-07-pruebas-hipotesis-experimentacion/04-pruebas-multiples.md).
 - Validá en datos separados (train/test split).
 - Reportá todas las variables que probaste, no solo las significativas.
 

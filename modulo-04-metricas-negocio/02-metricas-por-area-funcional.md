@@ -169,12 +169,13 @@ El equipo de ventas convierte interesados en clientes que pagan. Sus métricas g
 
 El pipeline de ventas se visualiza como un embudo:
 
-```
-Leads generados (1.000)
-   → Leads calificados (400)
-      → Oportunidades en negociación (150)
-         → Propuestas enviadas (80)
-            → Cerradas (40)
+```mermaid
+flowchart TD
+    L["📥 Leads generados<br/>1.000"] -->|"40%"| LC["🔍 Leads calificados<br/>400"]
+    LC -->|"37.5%"| OP["💬 Oportunidades<br/>150"]
+    OP -->|"53%"| PR["📝 Propuestas enviadas<br/>80"]
+    PR -->|"50%"| CE["✅ Cerradas<br/>40"]
+    L -.->|"tasa global: 4%"| CE
 ```
 
 En cada etapa, un porcentaje avanza a la siguiente. Ese porcentaje se llama **tasa de conversión de etapa**. El producto de todas las tasas de etapa te da la **tasa de conversión total**.

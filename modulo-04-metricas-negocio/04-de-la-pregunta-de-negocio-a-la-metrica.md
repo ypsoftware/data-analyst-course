@@ -25,6 +25,16 @@ Tu trabajo como analista es tomar esa frase ambigua, hacer las preguntas correct
 
 Cada vez que recibas un objetivo de negocio difuso, hacé estas cinco preguntas en orden. Para cuando termines, vas a tener una o más métricas bien definidas.
 
+```mermaid
+flowchart TD
+    IN["❓ Objetivo de negocio vago<br/>'los clientes se están yendo'"] --> P1["P1: ¿Qué significa exactamente?<br/>→ Definir 'cliente activo':<br/>¿compra en 30, 60 o 90 días?"]
+    P1 --> P2["P2: ¿Cómo sabríamos que lo logramos?<br/>→ Métricas lagging:<br/>tasa de retención, churn rate"]
+    P2 --> P3["P3: ¿Qué actividades influyen?<br/>→ Métricas leading:<br/>NPS, reclamos, tiempo de respuesta"]
+    P3 --> P4["P4: ¿Qué trade-offs aceptamos?<br/>→ Métricas de control:<br/>costo de retención vs. LTV"]
+    P4 --> P5["P5: ¿Quién es el dueño?<br/>→ Responsable claro<br/>de cada métrica"]
+    P5 --> OUT["🎯 Sistema de métricas<br/>con dueño y plan de acción"]
+```
+
 ### Pregunta 1: ¿Qué significa exactamente [verbo vago]?
 
 Los verbos de negocio son peligrosamente polisémicos. "Crecer", "mejorar", "retener", "ser más eficiente" — todos suenan bien y ninguno significa algo concreto hasta que lo definís.

@@ -140,7 +140,7 @@ En la práctica, **siempre usamos la variante aleatoria**. La exhaustiva es inte
 
 ## Bootstrap vs. permutación: ¿cuál uso?
 
-Ya viste **bootstrap** en el Módulo 6 para estimar intervalos de confianza. ¿Cuándo usar cada uno?
+Ya viste **bootstrap** en la [sección 6.6 (Intervalos de confianza y bootstrap)](../modulo-06-muestreo-distribuciones-probabilidad/06-intervalos-de-confianza-y-bootstrap.md) para estimar intervalos de confianza. ¿Cuándo usar cada uno?
 
 | | **Bootstrap** | **Permutación** |
 |---|---|---|

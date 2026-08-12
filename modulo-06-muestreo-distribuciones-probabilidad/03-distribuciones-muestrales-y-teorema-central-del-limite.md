@@ -30,6 +30,13 @@ El CLT (*Central Limit Theorem*) es la razón por la que la estadística inferen
 
 > **Si tomás muestras aleatorias suficientemente grandes de cualquier población, la distribución de las medias muestrales se aproxima a una distribución normal (forma de campana), sin importar la forma de la distribución original de los datos.**
 
+```mermaid
+graph LR
+    POP["🔴 Población<br/>distribución cualquiera<br/>asimétrica, plana, bimodal..."] -->|"tomar muchas<br/>muestras de tamaño n"| MUESTRAS["🟡 Muestras<br/>x̄₁, x̄₂, x̄₃, ... x̄ₖ"]
+    MUESTRAS -->|"n suficientemente<br/>grande"| CAMPANA["🟢 Distribución<br/>de las medias muestrales<br/>~ NORMAL"]
+    CAMPANA -.->|"sin importar<br/>la forma original"| POP
+```
+
 Tres condiciones necesarias:
 1. **Independencia:** las observaciones de la muestra deben ser independientes entre sí (el muestreo aleatorio lo garantiza).
 2. **Muestra suficientemente grande:** como regla general, n ≥ 30. Si la población ya es bastante simétrica, con menos alcanza. Si es muy asimétrica, necesitás más.
@@ -87,7 +94,7 @@ El CLT es el puente entre la estadística descriptiva (describir lo que ves) y l
 
 1. **Podés construir intervalos de confianza** (sección 6.5): "la media poblacional está entre X e Y con 95 % de confianza".
 
-2. **Podés hacer pruebas de hipótesis** (Módulo 7): "la diferencia entre el grupo A y el grupo B es estadísticamente significativa".
+2. **Podés hacer pruebas de hipótesis** (sección [7.1 — El marco de la prueba de hipótesis](../modulo-07-pruebas-hipotesis-experimentacion/01-el-marco-de-la-prueba-de-hipotesis.md)): "la diferencia entre el grupo A y el grupo B es estadísticamente significativa".
 
 3. **No necesitás que los datos originales sean normales.** El CLT se encarga de normalizar la distribución del estadístico.
 

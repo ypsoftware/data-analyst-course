@@ -2,7 +2,7 @@
 
 Ya sabés explorar, limpiar y descomponer una serie temporal. Ahora viene la pregunta que todo gerente te va a hacer: **"¿y cuánto vamos a vender el mes que viene?"**. Pronosticar es el arte de extender lo que sabemos del pasado hacia el futuro.
 
-En esta sección vas a construir modelos de pronóstico usando **regresión**, que ya conocés del Módulo 8. Lo nuevo es cómo adaptar la regresión para capturar tendencia y estacionalidad simultáneamente, y cómo medir si tu pronóstico sirve o no.
+En esta sección vas a construir modelos de pronóstico usando **regresión**, que ya conocés de la [sección 8.2 (regresión lineal simple)](../modulo-08-correlacion-regresion/02-regresion-lineal-simple.md). Lo nuevo es cómo adaptar la regresión para capturar tendencia y estacionalidad simultáneamente, y cómo medir si tu pronóstico sirve o no.
 
 > ⬅ [Anterior: 9.2 Descomposición de series temporales](02-descomposicion-de-series-temporales.md) &nbsp; | &nbsp; ▶ [Siguiente: 9.4 Introducción a datos de panel](04-introduccion-a-datos-de-panel.md)
 
@@ -16,7 +16,7 @@ Usando nuestra columna `periodo` (que creamos en la sección 9.1), la ecuación 
 
 $$\hat{Y}_t = \beta_0 + \beta_1 \cdot t$$
 
-Donde t es el número de período (0, 1, 2, ..., 107). Esto es exactamente una regresión lineal simple, como las del Módulo 8, pero ahora el predictor es el tiempo.
+Donde t es el número de período (0, 1, 2, ..., 107). Esto es exactamente una regresión lineal simple, como las que viste en la [sección 8.2](../modulo-08-correlacion-regresion/02-regresion-lineal-simple.md), pero ahora el predictor es el tiempo.
 
 **Ejemplo con datos reales.** Para las ventas de autos en Quebec:
 

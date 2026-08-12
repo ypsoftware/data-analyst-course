@@ -110,26 +110,22 @@ effect_size = 0.02  # diferencia absoluta en proporción
 # Necesitamos ~3,500 observaciones por grupo
 ```
 
-En el Módulo 6 vimos intervalos de confianza. Hay una conexión directa: si el intervalo de confianza del 95% para la diferencia entre grupos **no incluye el cero**, entonces el p-valor será < 0.05. Son dos caras de la misma moneda.
+En la [sección 6.6](../modulo-06-muestreo-distribuciones-probabilidad/06-intervalos-de-confianza-y-bootstrap.md) vimos intervalos de confianza. Hay una conexión directa: si el intervalo de confianza del 95% para la diferencia entre grupos **no incluye el cero**, entonces el p-valor será < 0.05. Son dos caras de la misma moneda.
 
 ---
 
 ## Resumen visual: el flujo de una prueba de hipótesis
 
-```
-1. Planteá H₀ y H₁
-        ↓
-2. Elegí α (típicamente 0.05)
-        ↓
-3. Recolectá datos
-        ↓
-4. Calculá el estadístico de prueba y el p-valor
-        ↓
-5. ¿p-valor < α?
-   ├─ SÍ → Rechazás H₀. El resultado es significativo.
-   └─ NO → No rechazás H₀. No hay evidencia suficiente.
-        ↓
-6. Interpretá en contexto de negocio (no solo "es significativo")
+```mermaid
+flowchart TD
+    H["1. Plantear hipótesis<br/>H₀: no hay diferencia<br/>H₁: sí hay diferencia"] --> A["2. Elegir nivel de significancia<br/>α = 0.05"]
+    A --> D["3. Recolectar datos<br/>y calcular estadístico de prueba"]
+    D --> PV["4. Calcular p-valor<br/>P(datos o más extremos | H₀)"]
+    PV --> DEC{"5. ¿p < α?"}
+    DEC -->|"✅ Sí"| RECH["Rechazar H₀<br/>el efecto es<br/>estadísticamente significativo"]
+    DEC -->|"❌ No"| NO["No rechazar H₀<br/>no hay evidencia suficiente<br/>para afirmar un efecto"]
+    RECH --> ACCION["6. Interpretar en contexto<br/>traducir a decisión de negocio"]
+    NO --> ACCION
 ```
 
 El paso 6 es clave y muchos lo olvidan. Volviendo al botón verde: si el p-valor es 0.001 pero la mejora es de 0.01 puntos porcentuales (una venta extra cada 10,000 visitantes), ¿vale la pena el cambio? **Significancia estadística ≠ importancia práctica.**

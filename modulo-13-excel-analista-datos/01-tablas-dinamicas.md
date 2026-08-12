@@ -91,6 +91,16 @@ Del panel lateral derecho arrastrás los campos a las cuatro zonas:
 | **Columnas** | Campos que definen las columnas del reporte | Mes (agrupado desde Fecha) |
 | **Valores** | Campos numéricos a resumir | Suma de Importe, Conteo de Cantidad |
 
+```mermaid
+graph TD
+    subgraph PIVOT["🧩 Tabla Dinámica"]
+        FILTROS["🔽 FILTROS<br/>segmentar todo<br/>ej: Año = 2024"]
+        COLUMNAS["↔️ COLUMNAS<br/>desglose horizontal<br/>ej: Mes"]
+        FILAS["↕️ FILAS<br/>desglose vertical<br/>ej: Región"]
+        VALORES["📊 VALORES<br/>métrica a mostrar<br/>ej: Suma de Ventas"]
+    end
+```
+
 **4. Pregunta de negocio: "¿Cuánto vendió cada vendedor por región?"**
 
 Configuración:

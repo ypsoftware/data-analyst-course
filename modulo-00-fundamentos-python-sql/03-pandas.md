@@ -528,6 +528,20 @@ El patrón *split-apply-combine* (dividir-aplicar-combinar) es una de las operac
 2. **Apply:** aplicar una función (suma, promedio, conteo) a cada grupo.
 3. **Combine:** juntar los resultados en una nueva tabla.
 
+```mermaid
+flowchart LR
+    A["🔵 DataFrame original<br/>región: N, S, E, N, S...<br/>ventas: 100, 200, 150..."] --> B["🔪 SPLIT<br/>dividir por región"]
+    B --> C1["Norte"]
+    B --> C2["Sur"]
+    B --> C3["Este"]
+    C1 --> D1["APPLY<br/>sum( )"]
+    C2 --> D2["APPLY<br/>sum( )"]
+    C3 --> D3["APPLY<br/>sum( )"]
+    D1 --> E["🔷 COMBINE<br/>Norte: 450<br/>Sur: 380<br/>Este: 520"]
+    D2 --> E
+    D3 --> E
+```
+
 ```python
 # Agrupar por región y sumar las ventas
 df.groupby("region")["venta_total"].sum()

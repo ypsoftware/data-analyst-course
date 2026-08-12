@@ -18,6 +18,22 @@ Davenport y Harris identificaron **cinco etapas de madurez analítica**, que fun
 | 4 | **Empresas analíticas** | Capacidad analítica de clase mundial a escala empresarial. Cultura de experimentación. | Varios años |
 | 5 | **Competidores analíticos** | La analítica *es* la estrategia. Barrera competitiva difícil de copiar. | Estado continuo, siempre evolucionando |
 
+```mermaid
+flowchart TD
+    subgraph PREGUNTAS["Niveles de preguntas que responde"]
+        direction LR
+        PRE["🔮 Prescriptiva<br/>¿Qué deberíamos hacer?"]
+        PRED["🔭 Predictiva<br/>¿Qué va a pasar?"]
+        DIAG["🔍 Diagnóstica<br/>¿Por qué pasó?"]
+        DESC["📋 Descriptiva<br/>¿Qué pasó?"]
+        PRE --- PRED --- DIAG --- DESC
+    end
+    subgraph ETAPAS["Etapas de madurez"]
+        direction LR
+        E5["5️⃣ Competidor<br/>analítico<br/>la analítica ES<br/>la estrategia"] -->|"evoluciona"| E4["4️⃣ Empresa<br/>analítica<br/>capacidad de<br/>clase mundial"] -->|"invierte"| E3["3️⃣ Aspiraciones<br/>analíticas<br/>sponsor +<br/>primer proyecto"] -->|"demuestra<br/>valor"| E2["2️⃣ Desvío<br/>probalo<br/>proyectos locales<br/>1 a 3 años"] -->|"resuelve<br/>lo básico"| E1["1️⃣ Pre-requisitos<br/>ni datos ni<br/>apoyo ejecutivo"]
+    end
+```
+
 Veamos cada una en detalle.
 
 ## Etapa 1: Pre-requisitos — "ni siquiera empezamos"

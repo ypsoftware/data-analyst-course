@@ -191,11 +191,12 @@ Cada fila es un gasto mensual de marketing por canal.
 
 A lo largo de las próximas cinco secciones, vas a seguir este flujo, que es exactamente el que usarías en un trabajo real:
 
-```
- ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐
- │   SQL    │───►│  Python  │───►│ Estadís- │───►│ Visuali- │───►│ Presenta-│
- │extracción│    │ limpieza │    │  tica    │    │  zación  │    │   ción   │
- └──────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘
+```mermaid
+flowchart LR
+    SQL["🗄️ SQL<br/>extraer datos<br/>de LuminaStore"] --> PY["🐍 Python<br/>limpiar y<br/>transformar"]
+    PY --> STAT["📐 Estadística<br/>analizar,<br/>modelar"]
+    STAT --> VIZ["📊 Visualización<br/>gráficos<br/>explicativos"]
+    VIZ --> PRES["📢 Presentación<br/>recomendaciones<br/>accionables"]
 ```
 
 1. **Sección 15.2 — Extracción con SQL:** escribís las consultas para obtener los datos que necesitás de cada pregunta. Acá definís qué columnas, qué filtros, qué agregaciones y qué joins. El output es un conjunto de CSVs limpios (o un script que los genera).

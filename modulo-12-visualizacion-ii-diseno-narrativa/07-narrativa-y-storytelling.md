@@ -47,6 +47,14 @@ Aristóteles identificó que toda historia efectiva tiene tres actos: **principi
 | **Desarrollo** | Conflicto, tensión, obstáculos | Qué muestran los datos, qué sorpresas aparecen, qué opciones hay |
 | **Final** | Resolución, clímax, cierre | Qué recomiendan los datos, llamado a la acción |
 
+```mermaid
+flowchart LR
+    A1["🎬 PRINCIPIO<br/>Setup / Contexto"] --> A2["⚡ DESARROLLO<br/>Conflicto / Tensión"] --> A3["🏁 FINAL<br/>Resolución / Acción"]
+    A1 -.- D1["En datos:<br/>'Las ventas cayeron 8%<br/>en el último trimestre'"]
+    A2 -.- D2["En datos:<br/>'La causa principal fue<br/>la pérdida de 2 clientes<br/>corporativos grandes'"]
+    A3 -.- D3["En datos:<br/>'Recomiendo diversificar<br/>la cartera con 5 clientes<br/>medianos en 6 meses'"]
+```
+
 El principio **no es** "bueno, hoy les voy a mostrar el reporte de ventas del Q3". Eso es un anuncio. El principio es plantar la semilla de una pregunta que el resto de la presentación va a responder.
 
 **Ejemplo concreto — presentación a gerencia de marketing.** Estás presentando los resultados de una campaña de email marketing:

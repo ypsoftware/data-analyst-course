@@ -19,6 +19,27 @@ El modelo de regresión lineal clásico (OLS) asume cuatro cosas:
 | **3. Homocedasticidad** | La varianza de los residuos es constante en todo el rango de predicción | Gráfico de residuos vs. valores ajustados |
 | **4. Normalidad de residuos** | Los residuos siguen una distribución normal | QQ-plot, histograma de residuos |
 
+```mermaid
+mindmap
+  root((Supuestos OLS))
+    Linealidad
+      Scatterplot Y vs X
+      Residuos vs ajustados
+      Patrón = problema
+    Independencia
+      Durbin-Watson
+      Residuos vs orden
+      Datos temporales
+    Homocedasticidad
+      Residuos vs ajustados
+      Forma de embudo
+      Varianza constante
+    Normalidad
+      QQ-plot
+      Histograma de residuos
+      Shapiro-Wilk
+```
+
 Vamos uno por uno con ejemplos concretos.
 
 ---

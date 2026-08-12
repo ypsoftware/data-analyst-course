@@ -10,7 +10,7 @@ Empecemos con una herramienta que Davenport y sus colegas diseñaron justamente 
 
 ## ¿Qué es DELTA?
 
-DELTA es un acrónimo que describe los cinco ingredientes que necesita una organización para competir con datos. Cada letra es una pieza del rompecabezas:
+DELTA es un acrónimo que describe los cinco ingredientes que necesita una organización para competir con datos. Cada letra es una pieza del rompecabezas. (Este modelo se introdujo brevemente en la [sección 4.1](../modulo-04-metricas-negocio/01-que-es-un-kpi.md) en el contexto de KPIs; acá lo desarrollamos en profundidad.)
 
 | Letra | Significado | Qué pregunta responde |
 |---|---|---|
@@ -19,6 +19,31 @@ DELTA es un acrónimo que describe los cinco ingredientes que necesita una organ
 | **L** | **Leadership** (liderazgo) | ¿Hay ejecutivos comprometidos que empujan la cultura analítica? |
 | **T** | **Targets** (objetivos) | ¿Sabemos en qué áreas del negocio concentrar la analítica? |
 | **A** | **Analysts** (analistas) | ¿Tenemos gente con las habilidades cuantitativas necesarias? |
+
+```mermaid
+mindmap
+  root((DELTA<br/>Capacidad<br/>Analítica))
+    D — Data
+      Datos integrados
+      Alta calidad
+      Fuentes distintivas
+    E — Enterprise
+      Gestión coordinada
+      Una sola verdad
+      Sin silos
+    L — Leadership
+      CEO comprometido
+      Cultura de evidencia
+      "¿Pensamos o sabemos?"
+    T — Targets
+      Foco estratégico
+      Capacidad distintiva
+      No dispersar esfuerzo
+    A — Analysts
+      Talento cuantitativo
+      Traductores al negocio
+      "PhDs with personality"
+```
 
 Una versión posterior del modelo, llamada DELTTA, agregó una segunda **T** para **Technology** (tecnología), reconociendo que en entornos de big data la arquitectura técnica es un factor aparte.
 

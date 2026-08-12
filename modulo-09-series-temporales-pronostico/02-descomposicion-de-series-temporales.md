@@ -8,6 +8,14 @@ En la sección anterior aprendiste a limpiar y visualizar una serie temporal. Ah
 - La **estacionalidad** te dice qué patrones se repiten y cuándo esperar picos y valles.
 - El **residuo** te dice qué eventos inesperados ocurrieron — y qué tan impredecible es tu serie.
 
+```mermaid
+flowchart LR
+    S["📈 Serie original<br/>Y(t)"] --> T["🔹 Tendencia<br/>suavizar con media móvil"]
+    S --> D["🔸 Sin tendencia<br/>Y(t) − T(t)"]
+    D --> E["🔹 Estacionalidad<br/>promedio por período<br/>enero, febrero..."]
+    D --> R["🔸 Residuo<br/>Y(t) − T(t) − E(t)<br/>lo que no es tendencia<br/>ni estacionalidad"]
+```
+
 > ⬅ [Anterior: 9.1 Exploración y limpieza de series temporales](01-exploracion-y-limpieza-de-series-temporales.md) &nbsp; | &nbsp; ▶ [Siguiente: 9.3 Modelado y pronóstico](03-modelado-y-pronostico.md)
 
 ---
@@ -15,6 +23,13 @@ En la sección anterior aprendiste a limpiar y visualizar una serie temporal. Ah
 ## Los dos modelos de descomposición
 
 Hay dos maneras estándar de combinar los componentes. La elección depende de si la estacionalidad se mantiene constante o crece con la tendencia.
+
+```mermaid
+flowchart TD
+    PREG{"¿La amplitud<br/>estacional es constante<br/>a lo largo del tiempo?"} -->|"✅ Sí"| ADI["➕ Modelo ADITIVO<br/>Y = T + E + R<br/>las fluctuaciones suman/restan<br/>una cantidad fija"]
+    PREG -->|"❌ No<br/>crece con la tendencia"| MULTI["✖️ Modelo MULTIPLICATIVO<br/>Y = T × E × R<br/>las fluctuaciones son<br/>proporcionales al nivel"]
+    MULTI --> ALT["💡 Alternativa:<br/>aplicar log(Y) y usar<br/>modelo aditivo"]
+```
 
 ### Modelo aditivo
 

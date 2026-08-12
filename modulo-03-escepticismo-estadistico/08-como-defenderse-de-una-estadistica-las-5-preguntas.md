@@ -2,6 +2,21 @@
 
 Huff cierra su libro con una herramienta simple y devastadora: cinco preguntas. No necesitás ser estadístico para hacerlas. Solo necesitás escepticismo, sentido común y la voluntad de no tragar entero. Frente a cualquier estadística — ya sea un titular de diario, un gráfico corporativo, una afirmación política o tu propio análisis antes de entregarlo — hacete estas cinco preguntas en orden. Si alguna falla, la estadística es sospechosa. Si fallan dos, es basura.
 
+```mermaid
+flowchart TD
+    EST["📰 Leés una estadística<br/>en un artículo o reporte"] --> Q1{"1️⃣ ¿Quién lo dice?<br/>¿Tiene sesgo? ¿Gana algo<br/>con que creas esto?"}
+    Q1 -->|"sesgo evidente"| DESC1["🗑️ Descartar<br/>fuente no confiable"]
+    Q1 -->|"parece neutral"| Q2{"2️⃣ ¿Cómo lo sabe?<br/>¿Método sólido? ¿Muestra<br/>representativa?"}
+    Q2 -->|"método dudoso"| DESC2["🗑️ Descartar<br/>datos no confiables"]
+    Q2 -->|"método sólido"| Q3{"3️⃣ ¿Qué falta?<br/>¿La cifra está en contexto?<br/>¿Falta el N, la dispersión?"}
+    Q3 -->|"falta información clave"| PREC1["⚠️ Precaución<br/>no decidas sin los datos faltantes"]
+    Q3 -->|"información completa"| Q4{"4️⃣ ¿Cambió el tema?<br/>¿La conclusión va más allá<br/>de lo que midieron?"}
+    Q4 -->|"cambió el tema"| DESC3["🗑️ Descartar<br/>conclusión no respaldada"]
+    Q4 -->|"no cambió"| Q5{"5️⃣ ¿Tiene sentido?<br/>¿Pasa la prueba<br/>del sentido común?"}
+    Q5 -->|"no"| PREC2["⚠️ Precaución<br/>investigar más"]
+    Q5 -->|"sí"| USA["✅ Podés usar esta estadística<br/>como insumo para decidir"]
+```
+
 > ⬅ [Anterior: 3.7 Cómo "estadisticular"](07-como-estadisticular.md) &nbsp; | &nbsp; ▶ [Siguiente: 3.9 Práctica — cazadores de malas estadísticas](09-practica-cazadores-de-malas-estadisticas.md)
 
 ---

@@ -36,10 +36,13 @@ Esta es la distinción más fundamental. Los sistemas de información empresaria
 
 Davenport desglosa la arquitectura de analítica y big data en seis elementos:
 
-```
-[Datos] → [Transformación] → [Repositorios] → [Herramientas analíticas] → [Visualización]
-                                                      ↓
-                                              [Procesos de despliegue]
+```mermaid
+flowchart LR
+    D["📦 Datos<br/>ERP, CRM, IoT,<br/>redes sociales"] --> T["🔄 Transformación<br/>ETL: limpiar,<br/>estandarizar, integrar"]
+    T --> R["🗄️ Repositorios<br/>Warehouse, Lake,<br/>Data Mart"]
+    R --> H["⚙️ Herramientas<br/>SQL, Python, R,<br/>Tableau, Power BI"]
+    H --> V["📊 Visualización<br/>dashboards,<br/>reportes"]
+    H --> DP["🔒 Despliegue<br/>seguridad, auditoría,<br/>privacidad"]
 ```
 
 ### 1. Gestión de datos (*Data Management*)

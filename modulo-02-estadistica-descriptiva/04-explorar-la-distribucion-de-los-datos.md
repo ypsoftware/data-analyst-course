@@ -460,6 +460,22 @@ Todos los valores aparecen con frecuencia aproximadamente igual. No hay un valor
 
 ---
 
+```mermaid
+flowchart TD
+    PREG["¿Qué querés ver<br/>de la distribución?"] --> FORMA{"¿Forma general?"}
+    FORMA -->|"Sí"| HIST["📊 Histograma<br/>dividir en bins, contar frecuencia"]
+    FORMA -->|"Sí"| KDE["📈 KDE / Densidad<br/>curva suave estimada"]
+    PREG --> COMP{"¿Comparar<br/>muchos grupos?"}
+    COMP -->|"Sí"| BOX["📦 Boxplot<br/>mediana, cuartiles, outliers<br/>ideal para muchos grupos lado a lado"]
+    COMP -->|"Sí"| VIOLIN["🎻 Violin plot<br/>boxplot + densidad<br/>más detalle, más espacio"]
+    PREG --> PERC{"¿Leer percentiles<br/>exactos?"}
+    PERC -->|"Sí"| ECDF["📐 ECDF<br/>escalera acumulativa<br/>cada salto = un dato real"]
+    PREG --> NORM{"¿Verificar<br/>normalidad?"}
+    NORM -->|"Sí"| QQ["📏 QQ-plot<br/>puntos sobre la diagonal = normal"]
+```
+
+---
+
 > **En criollo:** antes de calcular un solo número, mirá la forma de tus datos. Un histograma vale más que mil medias. Una tabla de frecuencia te dice exactamente dónde está la concentración. Un boxplot te muestra de un saque si hay outliers y si la distribución es simétrica. Un KDE te dibuja la curva suave para que veas la silueta general. Una ECDF te deja comparar grupos sin que un parámetro arbitrario te distorsione la vista.
 >
 > La estadística descriptiva empieza con los ojos. Si solo mirás números, podés pasar por alto una bimodalidad que esconde dos poblaciones distintas, una cola extrema que está inflando tu media, o datos que simplemente no tienen sentido. Graficar no es el paso final para embellecer un informe: es el paso **inicial** para entender qué está pasando.

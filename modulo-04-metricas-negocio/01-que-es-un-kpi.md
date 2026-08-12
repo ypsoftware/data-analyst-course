@@ -119,7 +119,7 @@ La clave es **atarla a una decisión y medirla como tasa, no como total acumulad
 
 ## El marco DELTA: más allá del KPI individual
 
-Davenport y Harris introdujeron el modelo DELTA para evaluar la capacidad analítica completa de una organización. No basta con tener buenos KPIs: necesitás un ecosistema que los sostenga:
+Davenport y Harris introdujeron el modelo DELTA para evaluar la capacidad analítica completa de una organización. No basta con tener buenos KPIs: necesitás un ecosistema que los sostenga. Esta es una introducción compacta; el modelo se desarrolla en profundidad con casos reales en la [sección 14.1 (El modelo DELTA)](../modulo-14-estrategia-analitica/01-el-modelo-delta.md).
 
 | Letra | Componente | Qué significa |
 |---|---|---|
@@ -135,7 +135,7 @@ Davenport y Harris introdujeron el modelo DELTA para evaluar la capacidad analí
 
 ## Las etapas de madurez analítica
 
-No todas las empresas están en el mismo punto del camino. Davenport identifica cinco etapas:
+No todas las empresas están en el mismo punto del camino. Davenport identifica cinco etapas (que se detallan con ejemplos completos en la [sección 14.2](../modulo-14-estrategia-analitica/02-etapas-de-madurez-analitica.md)):
 
 | Etapa | Nombre | Descripción |
 |---|---|---|

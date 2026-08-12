@@ -317,6 +317,19 @@ Si vas a hacer JOINs sobre tablas grandes, asegurate de que las columnas involuc
 
 ## Tabla comparativa de JOINs
 
+```mermaid
+flowchart LR
+    subgraph INNER["🔗 INNER JOIN"]
+        A1["A ∩ B<br/>solo registros<br/>con match en ambas"]
+    end
+    subgraph LEFT["⬅ LEFT JOIN"]
+        A2["Todo A<br/>+ matches de B<br/>nulos donde no hay match"]
+    end
+    subgraph RIGHT["➡ RIGHT JOIN"]
+        A3["Todo B<br/>+ matches de A<br/>nulos donde no hay match"]
+    end
+```
+
 | JOIN | Filas de la izquierda | Filas de la derecha | Qué pasa sin coincidencia |
 |---|---|---|---|
 | `INNER JOIN` | Solo las que coinciden | Solo las que coinciden | Se descartan |

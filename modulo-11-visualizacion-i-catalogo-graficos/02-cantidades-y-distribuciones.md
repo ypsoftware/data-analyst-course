@@ -2,6 +2,17 @@
 
 En esta sección vamos a cubrir dos de las preguntas más frecuentes al analizar datos: **"¿cuánto hay de cada cosa?"** (cantidades) y **"¿cómo se reparten los valores?"** (distribuciones). Son dos caras de una misma moneda: la primera compara magnitudes entre categorías, la segunda describe cómo varía una variable.
 
+```mermaid
+flowchart TD
+    PREG["¿Qué querés mostrar?"] --> CANT["📊 Cantidades<br/>barras, dot plot, heatmap"]
+    PREG --> DIST["📈 Distribuciones<br/>histograma, boxplot, KDE, ECDF"]
+    PREG --> PROP["🥧 Proporciones<br/>barras apiladas, waffle, treemap"]
+    PREG --> REL["🔗 Relaciones<br/>scatterplot, burbujas, correlograma"]
+    PREG --> TIEM["⏳ Series temporales<br/>líneas, slopegraph, conectado"]
+    PREG --> GEO["🗺️ Geoespacial<br/>coropletas, cartogramas, proyecciones"]
+    PREG --> INCE["⚠️ Incertidumbre<br/>barras de error, bandas de confianza"]
+```
+
 > ⬅ [Anterior: 11.1 Del dato a la estética visual](01-del-dato-a-la-estetica-visual.md) &nbsp; | &nbsp; ▶ [Siguiente: 11.3 Proporciones](03-proporciones.md)
 
 ---

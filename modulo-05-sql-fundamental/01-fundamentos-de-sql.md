@@ -413,6 +413,19 @@ ORDER BY nombre;        -- 3. Ordenar
 
 Pero la base de datos **ejecuta** en un orden distinto al que leemos:
 
+```mermaid
+flowchart LR
+    subgraph ESCRITURA["✍️ Vos escribís"]
+        direction LR
+        S1["SELECT"] --> S2["FROM"] --> S3["WHERE"] --> S4["ORDER BY"] --> S5["LIMIT"]
+    end
+    subgraph EJECUCION["⚙️ El motor ejecuta"]
+        direction LR
+        E1["FROM"] --> E2["WHERE"] --> E3["SELECT"] --> E4["ORDER BY"] --> E5["LIMIT"]
+    end
+    ESCRITURA -.->|"no coincide"| EJECUCION
+```
+
 1. **FROM** — identifica la tabla de origen.
 2. **WHERE** — filtra las filas que no cumplen la condición.
 3. **ORDER BY** — ordena las filas que sobrevivieron al filtro.

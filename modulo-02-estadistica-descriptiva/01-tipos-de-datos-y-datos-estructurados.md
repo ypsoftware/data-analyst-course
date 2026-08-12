@@ -10,6 +10,17 @@ Antes de calcular promedios, hacer gráficos o sacar conclusiones, necesitás sa
 
 Todos los datos que vas a analizar entran en una de estas dos grandes familias. Esta clasificación no es una formalidad académica: determina qué tipo de análisis podés hacer y qué gráficos tienen sentido.
 
+```mermaid
+graph TD
+    VAR["📦 Variables"] --> NUM["🔢 Numéricas<br/>cuantitativas"]
+    VAR --> CAT["🏷️ Categóricas<br/>cualitativas"]
+    NUM --> CONT["Continuas<br/>temperatura, ingreso, altura<br/>infinitos valores posibles"]
+    NUM --> DISC["Discretas<br/>cantidad de hijos, pedidos<br/>valores enteros contables"]
+    CAT --> NOM["Nominales<br/>color, país, método de pago<br/>sin orden natural"]
+    CAT --> ORD["Ordinales<br/>nivel educativo, satisfacción<br/>hay orden pero no distancia fija"]
+    DISC -.->|"⚠️ cuidado"| TRAP["Códigos numéricos disfrazados:<br/>código postal, DNI,<br/>estado civil codificado 1-2-3"]
+```
+
 ### Variables numéricas (cuantitativas)
 
 Representan **cantidades**. Podés sumarlas, restarlas, promediarlas y calcular cualquier estadístico descriptivo. Miden "cuánto" o "cuántos".

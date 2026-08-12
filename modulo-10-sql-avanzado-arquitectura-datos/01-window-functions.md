@@ -455,6 +455,16 @@ El motor de base de datos procesa las window functions en este orden:
 5. `ORDER BY` — ordena el resultado final
 6. `LIMIT` / `OFFSET` — limita filas
 
+```mermaid
+flowchart TD
+    FJ["1. FROM + JOIN<br/>obtener filas de las tablas"] --> WH["2. WHERE<br/>filtrar filas"]
+    WH --> GB["3. GROUP BY + HAVING<br/>agrupar y filtrar grupos"]
+    GB --> WF["4. WINDOW FUNCTIONS<br/>calcular rankings,<br/>acumulados, lag/lead"]
+    WF --> OB["5. ORDER BY<br/>ordenar resultado final"]
+    OB --> LO["6. LIMIT / OFFSET<br/>recortar filas"]
+    WF -.->|"⚠️ no disponible antes"| WH
+```
+
 Esto significa que **no podés usar una window function en `WHERE`**. Si necesitás filtrar por el resultado de una window function, envolvela en una subconsulta o un CTE:
 
 ```sql

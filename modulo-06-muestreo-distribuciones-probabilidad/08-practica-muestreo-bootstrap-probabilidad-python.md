@@ -451,5 +451,5 @@ Al terminar esta práctica, deberías poder responder:
 5. **Bayes:** un test de enfermedad tiene 99 % de sensibilidad y la enfermedad afecta al 0,1 % de la población. Si el test sale positivo, ¿la probabilidad de tener la enfermedad es ~99 % o mucho menor? ¿Por qué?
 
 ---
-⬅ [Anterior: 6.7 El teorema de Bayes](07-teorema-de-bayes.md)
+⬅ [Anterior: 6.7 El teorema de Bayes](07-teorema-de-bayes.md) &nbsp; | &nbsp; ▶ [Siguiente: 6.9 🔧 Checkpoint de salida](09-checkpoint.md)
 

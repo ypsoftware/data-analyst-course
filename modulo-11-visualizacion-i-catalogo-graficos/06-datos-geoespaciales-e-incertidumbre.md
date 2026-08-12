@@ -25,6 +25,17 @@ La Tierra es (aproximadamente) una esfera. Para mostrarla en un papel o pantalla
 - **Un país o continente:** Albers de área equivalente o proyección cónica.
 - **Una ciudad o región chica:** la proyección importa poco; cualquier proyección razonable funciona.
 
+```mermaid
+flowchart TD
+    PREG["🗺️ ¿Escala del mapa?"] --> MUND{"¿Mapa mundial?"}
+    MUND -->|"importan las áreas"| GOODE["Goode Homolosine<br/>área equivalente<br/>corta océanos"]
+    MUND -->|"compromiso visual"| ROBIN["Robinson / Winkel Tripel<br/>balance área-ángulo<br/>atlas y textbooks"]
+    PREG --> PAIS{"¿País o continente?"}
+    PAIS -->|"Sí"| ALBERS["Albers / cónica<br/>área equivalente<br/>para latitudes medias"]
+    PREG --> CIUDAD{"¿Ciudad o región chica?"}
+    CIUDAD -->|"Sí"| CUALQ["Cualquier proyección<br/>razonable funciona<br/>la distorsión es mínima"]
+```
+
 Para mapas de EE.UU., es práctica común mover Alaska y Hawái debajo de los 48 estados contiguos. Pero **nunca cambies la escala**: si movés Alaska y además la encogés (como hacen muchos mapas), estás mintiendo. Alaska es el doble de grande que Texas, y tu mapa debería mostrarlo.
 
 ### Capas: el mapa como un sándwich

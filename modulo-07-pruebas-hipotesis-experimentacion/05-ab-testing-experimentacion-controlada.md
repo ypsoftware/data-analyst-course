@@ -40,6 +40,19 @@ Este error se llama **confusión** (confounding): una variable externa (edad) es
 
 ---
 
+```mermaid
+flowchart TD
+    DEF["🎯 Definir métrica objetivo<br/>y efecto mínimo detectable"] --> SIZE["📏 Calcular tamaño de muestra<br/>potencia = 80%, α = 0.05"]
+    SIZE --> RAND["🎲 Aleatorizar<br/>asignar usuarios a A (control)<br/>y B (tratamiento)"]
+    RAND --> COLLECT["📊 Recolectar datos<br/>NO mirar resultados antes<br/>de alcanzar el N planeado"]
+    COLLECT --> CALC["📐 Calcular significancia<br/>p-valor, intervalo de confianza"]
+    CALC --> DEC{"¿Resultado<br/>significativo?"}
+    DEC -->|"✅ Sí"| ROLL["🚀 Desplegar ganador<br/>a todos los usuarios"]
+    DEC -->|"❌ No"| LEARN["📚 Aprender<br/>documentar, probar<br/>otra variante"]
+    LEARN --> DEF
+    ROLL --> DEF
+```
+
 ## Paso a paso: cómo diseñar y ejecutar un test A/B
 
 Vamos a simular un caso completo de principio a fin.
@@ -47,6 +60,8 @@ Vamos a simular un caso completo de principio a fin.
 **El escenario.** Trabajás en una plataforma de e-learning. Actualmente el botón de inscripción a cursos dice "Inscribirme". El equipo de marketing propone cambiarlo a "Empezá a aprender hoy". Quieren saber cuál genera más inscripciones.
 
 ### Paso 1: Definir la métrica y la hipótesis
+
+Este paso sigue el marco que ya viste en detalle en la [sección 7.1 (El marco de la prueba de hipótesis)](01-el-marco-de-la-prueba-de-hipotesis.md). Si no recordás la lógica de H₀, H₁ o el nivel de significancia α, pegale una releída rápida antes de seguir.
 
 - **Métrica objetivo (*success metric*):** tasa de conversión a inscripción (inscripciones ÷ visitantes únicos que vieron el botón).
 - **H₀:** El nuevo texto no cambia la tasa de conversión (p_nuevo = p_actual).

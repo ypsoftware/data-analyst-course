@@ -22,38 +22,16 @@ La idea central es simple y poderosa: **descomponer un problema de negocio en su
 
 El ciclo tiene seis etapas. No son rígidas ni lineales — en la práctica vas a ir y venir entre ellas constantemente. Pero sirven como mapa mental de dónde estás parado y qué te falta.
 
-```
-  ┌──────────────────────────────────────┐
-  │                                      │
-  ▼                                      │
-┌─────────────────┐                      │
-│  1. Entender    │                      │
-│   el negocio    │                      │
-└────────┬────────┘                      │
-         ▼                               │
-┌─────────────────┐                      │
-│  2. Entender    │                      │
-│   los datos     │                      │
-└────────┬────────┘                      │
-         ▼                               │
-┌─────────────────┐                      │
-│  3. Preparar    │ ← Acá se pasa más    │
-│   los datos     │   tiempo del que     │
-└────────┬────────┘   parece             │
-         ▼                               │
-┌─────────────────┐                      │
-│  4. Analizar /   │                      │
-│   Modelar        │                      │
-└────────┬────────┘                      │
-         ▼                               │
-┌─────────────────┐                      │
-│  5. Evaluar     │──────────────────────┘
-└────────┬────────┘   (volvés a etapas
-         ▼             anteriores si algo
-┌─────────────────┐    no cierra)
-│  6. Comunicar /  │
-│   Desplegar      │
-└─────────────────┘
+```mermaid
+flowchart TD
+    NEG["🏢 1. Entender el negocio<br/>¿qué decisión hay que tomar?"] --> DAT["📊 2. Entender los datos<br/>¿qué datos tenemos? ¿son suficientes?"]
+    DAT --> PRE["🧹 3. Preparar los datos<br/>limpiar, transformar, integrar<br/>~70% del tiempo total"]
+    PRE --> MOD["⚙️ 4. Modelar / Analizar<br/>estadística, machine learning,<br/>visualización exploratoria"]
+    MOD --> EVA["🔍 5. Evaluar<br/>¿el modelo responde<br/>la pregunta de negocio?"]
+    EVA --> COM["📢 6. Comunicar / Desplegar<br/>presentar hallazgos,<br/>integrar en procesos"]
+    EVA -.->|"no convence"| NEG
+    EVA -.->|"datos insuficientes"| DAT
+    EVA -.->|"necesita más limpieza"| PRE
 ```
 
 Las flechas curvas no son decoración: son la parte más importante del diagrama. En todo proyecto real, vas a descubrir en la etapa 3 que los datos que necesitás no existen, y vas a volver a la etapa 2 para buscar una fuente alternativa. Vas a estar en la etapa 4 y darte cuenta de que tu análisis no responde la pregunta que formulaste en la etapa 1, y vas a reformular la pregunta. Vas a evaluar tus resultados en la etapa 5 y encontrar algo raro que te obligue a volver a preparar los datos. Esto no es un fracaso del proceso — **es el proceso.**

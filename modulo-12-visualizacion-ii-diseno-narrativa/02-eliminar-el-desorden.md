@@ -116,6 +116,15 @@ Knaflic propone un proceso sistemático de seis pasos para eliminar el desorden 
 
 **Situación de ejemplo:** sos analista de una cadena de supermercados. Preparás un gráfico de barras verticales que muestra el ticket promedio mensual por cliente durante 2024. Querés comunicar que el ticket promedio cayó entre abril y agosto.
 
+```mermaid
+flowchart TD
+    P1["1️⃣ Quitar bordes<br/>el borde del gráfico<br/>no aporta información"] --> P2["2️⃣ Quitar gridlines<br/>o volverlas gris muy claro<br/>si son necesarias"]
+    P2 --> P3["3️⃣ Quitar marcadores<br/>de datos innecesarios<br/>círculos, triángulos extra"]
+    P3 --> P4["4️⃣ Limpiar etiquetas<br/>de ejes: rotar, acortar,<br/>eliminar redundancia"]
+    P4 --> P5["5️⃣ Etiquetar datos<br/>directamente sobre<br/>el gráfico, no con leyenda"]
+    P5 --> P6["6️⃣ Usar color<br/>con moderación y<br/>de manera consistente"]
+```
+
 ### Paso 1: Quitá el borde del gráfico
 
 El borde — ese rectángulo negro o gris que encierra toda el área del gráfico — es el elemento más innecesario de todos. No existe fuera de los valores por defecto de Excel. En una revista, en un diario, en un dashboard profesional, ningún gráfico serio tiene borde.

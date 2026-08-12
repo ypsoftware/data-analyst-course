@@ -12,6 +12,20 @@ Dicho esto, vamos a recorrer las tres pruebas más importantes. Y para cada una 
 
 ---
 
+```mermaid
+flowchart TD
+    PREG["¿Qué querés comparar?"] --> UNA{"¿Una muestra<br/>contra un valor<br/>de referencia?"}
+    UNA -->|"Sí"| T1["t-test de 1 muestra"]
+    PREG --> DOS{"¿Dos grupos<br/>independientes?"}
+    DOS -->|"Sí"| T2["t-test de Welch<br/>por defecto<br/>(no asume varianzas iguales)"]
+    PREG --> PAR{"¿Dos mediciones<br/>misma persona/unidad?"}
+    PAR -->|"Sí"| T3["t-test pareado"]
+    PREG --> MULT{"¿Tres o más<br/>grupos?"}
+    MULT -->|"Sí"| ANOVA["ANOVA<br/>¿al menos un grupo<br/>es distinto?"]
+    PREG --> CAT{"¿Variables<br/>categóricas?"}
+    CAT -->|"Sí"| CHI["Chi-cuadrado<br/>prueba de independencia"]
+```
+
 ## La prueba t: comparar medias de dos grupos
 
 La **prueba t** (t-test) es, probablemente, la prueba estadística más famosa del mundo. Fue desarrollada por William Sealy Gosset en 1908 mientras trabajaba para la cervecería Guinness. Como la empresa no le permitía publicar con su nombre real, firmó como *"Student"*. Por eso a veces la ves como *Student's t-test*.

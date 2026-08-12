@@ -68,6 +68,13 @@ Muchas organizaciones organizan su data lake en capas progresivas de calidad:
 
 Los analistas trabajan casi siempre en la capa Gold. Las capas Bronze y Silver son terreno de ingenieros de datos.
 
+```mermaid
+flowchart LR
+    BR["🟤 BRONZE<br/>datos crudos<br/>CSV, JSON, logs<br/>sin validar"] -->|"limpiar, tipar,<br/>deduplicar"| SIL["⚪ SILVER<br/>datos validados<br/>tipos correctos<br/>sin duplicados"]
+    SIL -->|"agregar, unir,<br/>crear métricas"| GOLD["🟡 GOLD<br/>datos listos<br/>para reportes<br/>y dashboards"]
+    GOLD -.->|"el analista<br/>trabaja acá"| USER["👩‍💻 Consultas SQL<br/>Tableau, Power BI"]
+```
+
 ---
 
 ## SQL sobre datos masivos: motores de consulta distribuida
