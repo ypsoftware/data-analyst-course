@@ -1,5 +1,11 @@
 # SOURCES — Curso de Analista de Datos
 
+> Este curso se inspira en las siguientes obras pero no reproduce su
+> contenido: todo el texto, ejemplos, ejercicios y diagramas de este
+> repositorio fueron escritos y traducidos por el autor. Los derechos de
+> autor de los libros listados pertenecen a sus respectivos autores y
+> editoriales. Ver [LICENSE](LICENSE).
+
 ## Estadística y probabilidad
 - *Practical Statistics for Data Scientists* — Bruce, Bruce, Gedeck (**Bruce**). Referencia principal, código R/Python.
 - *Beginning Statistics With Data Analysis* (**Beginning**). Fundamentos clásicos.

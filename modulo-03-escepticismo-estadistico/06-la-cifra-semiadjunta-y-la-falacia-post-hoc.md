@@ -10,15 +10,15 @@ Hay dos maniobras estadísticas tan elegantes que cuesta detectarlas incluso cua
 
 Si no podés probar lo que querés, **probá otra cosa** y hacé de cuenta que es lo mismo. En el ruido de la discusión, casi nadie va a notar el cambio de tema.
 
-### "Mata 31,108 gérmenes en 11 segundos"
+### "Elimina 47,520 bacterias en 9 segundos"
 
-La publicidad de un desinfectante anuncia con orgullo: "Prueba de laboratorio certificada: media onza de nuestro producto mata 31,108 gérmenes en 11 segundos." Hay fotos de científicos con guardapolvos blancos. Parece ciencia seria.
+La publicidad del desinfectante "Microkill" anuncia con orgullo: "Prueba de laboratorio certificada: media onza de nuestro producto elimina 47,520 bacterias en 9 segundos." Hay fotos de científicos con guardapolvos blancos. Parece ciencia seria.
 
 **Lo que no te dicen:**
-- El experimento fue en un **tubo de ensayo**, no en una garganta humana.
-- El producto, al diluirse según las instrucciones para no quemar el tejido, pierde gran parte de su potencia en el cuerpo.
-- Nadie sabe qué germen causa los resfriados — y probablemente ni siquiera sea un germen (hoy sabemos que la mayoría son virus).
-- Matar gérmenes en un tubo de ensayo no tiene **ninguna conexión demostrada** con curar o prevenir resfriados.
+- El experimento fue en una **placa de Petri**, no en una superficie de cocina real.
+- El producto, al diluirse según las instrucciones de uso doméstico, pierde más del 60 % de su potencia.
+- Nadie sabe exactamente qué combinación de microorganismos causa las infecciones estomacales comunes.
+- Eliminar bacterias en una placa de laboratorio no tiene **ninguna conexión demostrada** con prevenir intoxicaciones alimentarias en una cocina real.
 
 El dato es real. Lo que "prueba" es falso. La conexión entre el dato y la conclusión es pura imaginación.
 
@@ -26,57 +26,57 @@ El dato es real. Lo que "prueba" es falso. La conexión entre el dato y la concl
 
 ---
 
-### "El 27 % de los médicos eminentes fuma Throaties"
+### "El 31 % de los odontólogos recomienda Fumalux"
 
-Este aviso clásico de cigarrillos se usó durante décadas. La cifra podía ser cierta — no importa. La implicación ("si los médicos las eligen, deben ser menos dañinas") es falsa. Los médicos no tienen información privilegiada sobre marcas de cigarrillos. Fumar Throaties no es más seguro porque lo haga un médico. El dato es real y está certificado. La conclusión implícita no tiene ningún sustento.
+Este aviso clásico de cigarrillos se usó durante décadas en Latinoamérica. La cifra podía ser cierta — no importa. La implicación ("si los odontólogos la recomiendan, debe ser menos dañina") es falsa. Los odontólogos no tienen información privilegiada sobre la seguridad de marcas de cigarrillos. Fumar Fumalux no es más seguro porque lo haga un profesional de la salud. El dato es real y está certificado. La conclusión implícita no tiene ningún sustento.
 
 ---
 
-### "Extrae 26 % más jugo" — ¿más que qué?
+### "Extrae 34 % más rendimiento" — ¿más que qué?
 
-Un extractor de jugos se anuncia como "26 % más efectivo, probado en laboratorio y avalado por Good Housekeeping". Suena muy bien. Hasta que preguntás: **¿26 % más que qué?**
+Un electrodoméstico de cocina se anuncia como "34 % más efectivo, probado en laboratorio y avalado por la Asociación del Hogar". Suena muy bien. Hasta que preguntás: **¿34 % más que qué?**
 
-Cuando lograron que los fabricantes respondieran, la respuesta fue: "más que un exprimidor manual antiguo". No más que otros extractores eléctricos del mercado. El 26 % era rigurosamente cierto... y completamente irrelevante para tu decisión de compra.
+Cuando lograron que los fabricantes respondieran, la respuesta fue: "más que un procesador manual de hace 20 años". No más que otros modelos eléctricos del mercado actual. El 34 % era rigurosamente cierto... y completamente irrelevante para tu decisión de compra.
 
 ---
 
 ### Cuando la estadística dice lo contrario de la realidad
 
-Huff encontró uno de los ejemplos más retorcidos de cifra semiadjunta en una encuesta sobre prejuicio racial. Resulta que:
+Una encuesta sobre discriminación en el ámbito laboral arrojó un resultado retorcido:
 
-- El 66 % de las personas **sin** prejuicio racial decía que los negros **no** tenían igualdad de oportunidades laborales.
-- El 66 % de las personas **con** prejuicio racial decía que los negros **sí** tenían igualdad de oportunidades.
+- El 71 % de las personas **sin** actitudes discriminatorias decía que las minorías **no** tenían igualdad de oportunidades laborales.
+- El 71 % de las personas **con** actitudes discriminatorias decía que las minorías **sí** tenían igualdad de oportunidades.
 
-Si hacés la encuesta durante un período en que el prejuicio racial **aumenta**, cada vez más gente va a responder que "los negros tienen igualdad de oportunidades". Podés publicar el titular: "¡Encuesta muestra que la discriminación racial está disminuyendo!" — justo cuando en realidad está **empeorando**.
+Si hacés la encuesta durante un período en que la discriminación **aumenta**, cada vez más gente va a responder que "las minorías tienen igualdad de oportunidades". Podés publicar el titular: "¡Encuesta muestra que la discriminación laboral está disminuyendo!" — justo cuando en realidad está **empeorando**.
 
 El dato es real. La conclusión no solo es falsa: es lo opuesto a la verdad.
 
 ---
 
-### "Más gente muere en aviones ahora que en 1910"
+### "Más pasajeros lesionados en ómnibus ahora que en 1990"
 
-Técnicamente cierto. En 1910 casi nadie volaba. Hoy vuelan millones. Comparar números absolutos sin ajustar por el cambio gigantesco en la cantidad de pasajeros es absurdo. Pero el titular vende.
+Técnicamente cierto. En 1990 el transporte interurbano era mínimo. Hoy viajan millones. Comparar números absolutos sin ajustar por el cambio gigantesco en la cantidad de pasajeros es absurdo. Pero el titular vende.
 
-**La tasa correcta** es muertes por millón de pasajeros-milla. Ahí los aviones modernos son muchísimo más seguros. Pero "la tasa de fatalidad aérea bajó" no vende tanto como "más muertos que nunca".
+**La tasa correcta** es lesionados por millón de pasajeros-kilómetro. Ahí los ómnibus modernos son muchísimo más seguros. Pero "la tasa de accidentes en ómnibus bajó" no vende tanto como "más lesionados que nunca".
 
-Huff aplica la misma lógica a:
-- **Trenes:** "4,712 muertes por ferrocarril en un año." Suena aterrador. Pero casi la mitad fueron autos chocando contra trenes en pasos a nivel, y la mayoría del resto eran polizones. Solo **132** eran pasajeros. Y faltan los pasajeros-milla para comparar.
-- **Seguridad vial:** más accidentes en días soleados que en días de niebla. ¿Manejar con niebla es más seguro? No — simplemente hay más días soleados que días de niebla.
+La misma lógica aplica a:
+- **Motocicletas:** "1,240 muertes por moto en un año." Suena aterrador. Pero casi la mitad fueron conductores sin casco que circulaban de noche. Solo **87** eran pasajeros con casco en horario diurno. Y faltan los pasajeros-kilómetro para comparar.
+- **Seguridad peatonal:** más atropellos en días despejados que en días de lluvia. ¿Caminar bajo la lluvia es más seguro? No — simplemente hay más días despejados que días de lluvia, y más gente camina cuando no llueve.
 
 ---
 
 ### La maniobra "antes y después"
 
-La publicidad y la política usan una versión del "antes/después" donde lo que cambió no es solo lo que te quieren vender. Huff analiza un comunicado de la campaña republicana de 1948:
+La publicidad y la política usan una versión del "antes/después" donde lo que cambió no es solo lo que te quieren vender. Analicemos un comunicado de campaña del "Partido Alianza":
 
-> "Cuando Dewey fue electo gobernador en 1942, el salario mínimo docente en algunos distritos era de \$900 al año. Hoy los docentes de Nueva York disfrutan los salarios más altos del mundo. (...) Los salarios mínimos en la ciudad de Nueva York van de \$2,500 a \$5,325."
+> "Cuando el Gobernador asumió en 2018, el salario mínimo de los enfermeros en algunos pueblos del interior era de ₲ 2,200,000 al mes. Hoy los enfermeros de nuestro departamento disfrutan los salarios más altos de la región. (...) Los salarios en la capital van de ₲ 4,500,000 a ₲ 8,300,000."
 
 Paso a paso:
-1. El "antes" (\$900) es el salario mínimo en **cualquier distrito rural** del estado.
-2. El "después" (\$2,500–\$5,325) es el rango en **la ciudad de Nueva York solamente**.
-3. Se omiten todos los factores intermedios: inflación de la posguerra, crecimiento económico general, cambios demográficos.
+1. El "antes" (₲ 2,200,000) es el salario mínimo en **cualquier pueblo rural** del departamento.
+2. El "después" (₲ 4,500,000–₲ 8,300,000) es el rango en **la capital solamente**.
+3. Se omiten todos los factores intermedios: inflación acumulada, crecimiento económico general, cambios en la demanda de servicios de salud.
 
-El dato del "antes" y el dato del "después" son reales. La conclusión implícita ("Dewey mejoró los salarios docentes") no está probada por esos datos. Es la versión estadística de la foto "antes y después" de un tratamiento capilar donde la modelo cambió el peinado, la iluminación y la expresión.
+El dato del "antes" y el dato del "después" son reales. La conclusión implícita ("el Gobernador mejoró los salarios de enfermería") no está probada por esos datos. Es la versión estadística de la foto "antes y después" de un tratamiento capilar donde la modelo cambió el peinado, la iluminación y la expresión.
 
 ---
 
@@ -84,51 +84,51 @@ El dato del "antes" y el dato del "después" son reales. La conclusión implíci
 
 Si una cosa ocurre después de otra, asumir que la primera **causó** la segunda es una de las falacias más antiguas de la humanidad. Y sin embargo, en el camuflaje de tablas y gráficos de correlación, sigue colándose diariamente en los medios.
 
-### Fuman, luego suspenden (¿o suspenden, luego fuman?)
+### Toman energizantes, luego bajan las notas (¿o bajan las notas, luego toman energizantes?)
 
-Alguien hizo un estudio serio: los fumadores obtienen peores notas en la universidad que los no fumadores. La correlación es real y estadísticamente significativa. Hasta ahí los datos.
+Un investigador de la "Universidad del Valle" hizo un estudio: los estudiantes que consumen bebidas energizantes regularmente obtienen peores calificaciones que los que no las consumen. La correlación es real y estadísticamente significativa. Hasta ahí los datos.
 
-Lo que **no** dicen los datos es por qué. Los propagandistas antitabaco concluyeron: fumar **causa** bajo rendimiento académico. Dejá de fumar y tus notas subirán.
+Lo que **no** dicen los datos es por qué. Los medios concluyeron: las bebidas energizantes **causan** bajo rendimiento académico. Dejá de consumirlas y tus notas subirán.
 
 Pero hay explicaciones alternativas igualmente plausibles:
-- Los estudiantes que sacan malas notas, por frustración o estrés, empiezan a fumar más. (La causalidad iría al revés.)
-- Existe un tercer factor: la personalidad extrovertida y poco estudiosa **causa** tanto el tabaquismo como las bajas notas. (Ni fumar causa las notas ni las notas causan fumar — ambos son efectos de una tercera variable.)
+- Los estudiantes que duermen mal o estudian a último momento recurren a los energizantes. La causalidad iría al revés.
+- Existe un tercer factor: los estudiantes que trabajan de noche y estudian de día **tienen** tanto malas notas como alto consumo de energizantes. Ni uno causa lo otro — ambos son efectos de una tercera variable.
 
 > **Regla:** correlación no es causalidad. Repetilo hasta que te salga automáticamente. Que dos cosas varíen juntas no significa que una cause la otra.
 
 ---
 
-### Ministros y ron: la correlación espuria perfecta
+### El precio del cemento y la matrícula universitaria: la correlación espuria perfecta
 
-Huff cuenta que alguien encontró una correlación altísima entre los **salarios de los ministros presbiterianos en Massachusetts** y el **precio del ron en La Habana**.
+Alguien encontró una correlación altísima entre el **precio de la bolsa de cemento** y la **cantidad de estudiantes inscriptos en universidades privadas** a lo largo de 15 años.
 
-¿Los pastores se benefician del comercio de ron? ¿O el ron sube porque los pastores rezan más? Ninguna de las dos. Ambos suben por una tercera variable: **la inflación mundial**. A lo largo del tiempo, casi todo sube de precio. Cualquier par de variables con tendencia creciente va a mostrar correlación.
+¿Los albañiles se hacen universitarios cuando sube el cemento? ¿O las universidades consumen cemento? Ninguna de las dos. Ambos suben por una tercera variable: **el crecimiento económico general**. Cuando la economía crece, se construye más (sube la demanda de cemento) y más familias pueden pagar universidad privada (sube la matrícula). Cualquier par de variables con tendencia creciente va a mostrar correlación.
 
-Huff extiende esto a una lista de cosas que correlacionan en el mundo moderno simplemente porque todo crece: cantidad de estudiantes universitarios, cantidad de internos en instituciones mentales, consumo de cigarrillos, incidencia de enfermedades cardíacas, salarios docentes en California, ganancias de los casinos de Nevada. Mostrar correlación entre cualquiera de estas dos variables es trivial. Concluir una causa es ridículo.
-
----
-
-### La universidad y el matrimonio
-
-La revista *This Week* publicó: "Si sos mujer, ir a la universidad **dispara** tus chances de quedarte soltera. Solo el 65 % de las graduadas universitarias de mediana edad están casadas, contra el 83 % de la población femenina general."
-
-Los datos venían de un estudio serio de Cornell. La conclusión — "ir a la universidad reduce tus chances de casarte" — era de la revista. Pero hay una posibilidad alternativa: ¿y si las mujeres que de todos modos no se habrían casado son las que eligieron ir a la universidad? ¿Y si la personalidad o las circunstancias que las llevaron a la universidad son las mismas que redujeron su probabilidad de casarse? Los datos no distinguen entre estas hipótesis.
+Esta lógica se extiende a una lista de cosas que correlacionan simplemente porque todo crece: cantidad de vehículos patentados, consumo de electricidad, ventas de celulares, cantidad de divorcios, turismo receptivo. Mostrar correlación entre cualquiera de estas dos variables es trivial. Concluir una causa es ridículo.
 
 ---
 
-### Leche y cáncer
+### La universidad y el estado civil
 
-Huff documenta un artículo médico alarmista: el cáncer era más frecuente en Nueva Inglaterra, Minnesota, Wisconsin y Suiza (donde se consume mucha leche) y raro en Ceilán (donde se consume poca). Las mujeres inglesas — tomadoras de leche — tenían 18 veces más cáncer que las japonesas. Conclusión del artículo: la leche causa cáncer.
+La "Revista Actualidad" publicó: "Si sos mujer, ir a la universidad **dispara** tus chances de no casarte. Solo el 62 % de las graduadas universitarias de mediana edad están casadas, contra el 81 % de la población femenina general."
 
-Lo que faltaba: el cáncer es una enfermedad que ataca en la mediana edad o después. En los países que consumen más leche, la gente en promedio **vive más años**, y por lo tanto tiene más tiempo para desarrollar cáncer. En países como Japón (en ese momento) o Ceilán, la expectativa de vida era menor: la gente moría antes de otras causas. Controlar por **edad** destruye completamente la supuesta relación leche-cáncer.
+Los datos venían de un estudio del "Instituto de Estudios Sociales del Sur". La conclusión — "ir a la universidad reduce tus chances de casarte" — era de la revista. Pero hay una posibilidad alternativa: ¿y si las mujeres que de todos modos no se habrían casado son las que eligieron — y pudieron — ir a la universidad? ¿Y si el contexto socioeconómico que las llevó a la universidad es el mismo que postergó o evitó el matrimonio? Los datos no distinguen entre estas hipótesis.
 
 ---
 
-### El dedo del pie: otro clásico de confusión generacional
+### Embutidos y enfermedad cardíaca
 
-La profesora Helen Walker (citada por Huff) describe un estudio que encuentra que las mujeres mayores tienden a caminar con las puntas de los pies más hacia afuera que las jóvenes. ¿Conclusión? Con la edad, los pies se abren.
+La "Revista Actualidad" publicó otro artículo alarmista: las enfermedades cardíacas eran más frecuentes en las provincias del sur y en países como Uruguay y Argentina (donde se consumen muchos embutidos) y raras en zonas rurales del altiplano (donde se consumen pocos). Conclusión del artículo: los embutidos causan enfermedades del corazón.
 
-Pero hay otra explicación: las mujeres mayores crecieron en una época donde a las señoritas **se les enseñaba** a caminar con los pies hacia afuera (postura "elegante"). Las jóvenes crecieron en una época donde eso se desaconsejaba. La diferencia no es efecto de la edad — es efecto de la **cohorte generacional**. Para probar el efecto de la edad habría que seguir a las mismas mujeres durante décadas. Sin ese dato longitudinal, atribuir causalidad es una conjetura.
+Lo que faltaba: las enfermedades cardíacas atacan mayormente después de los 50 años. En las regiones que consumen más embutidos, la gente en promedio **vive más años**, y por lo tanto tiene más tiempo para desarrollar enfermedades cardíacas. En las zonas rurales más pobres, la expectativa de vida es menor: la gente muere antes de otras causas. Controlar por **edad** destruye completamente la supuesta relación embutidos-corazón.
+
+---
+
+### La postura al caminar: otro clásico de confusión generacional
+
+Un estudio encuentra que las personas mayores tienden a caminar con las puntas de los pies más hacia afuera que las jóvenes. ¿Conclusión? Con la edad, los pies se abren.
+
+Pero hay otra explicación: las personas de 60 años crecieron en una época donde en las academias de baile y etiqueta **se enseñaba** a caminar con los pies hacia afuera (postura "distinguida"). Las jóvenes crecieron en una época donde el calzado deportivo y la postura neutra se volvieron la norma. La diferencia no es efecto de la edad — es efecto de la **cohorte generacional**. Para probar el efecto de la edad habría que seguir a las mismas personas durante décadas. Sin ese dato longitudinal, atribuir causalidad es una conjetura.
 
 ---
 
@@ -137,9 +137,9 @@ Pero hay otra explicación: las mujeres mayores crecieron en una época donde a 
 | Pregunta | Qué revela |
 |---|---|
 | ¿Podría la causalidad ser al revés? | ¿B causa A en vez de A causar B? |
-| ¿Hay una tercera variable que explique ambas? | En series temporales largas, la inflación o el crecimiento poblacional crean correlaciones falsas |
+| ¿Hay una tercera variable que explique ambas? | En series temporales largas, el crecimiento económico o poblacional crean correlaciones falsas |
 | ¿Los grupos son comparables en factores relevantes? | ¿Se controló por edad, ingreso, educación, ubicación, etc.? |
-| ¿La correlación se mantiene fuera del rango estudiado? | Si más lluvia = más maíz, ¿10 veces más lluvia = 10 veces más maíz? (No: eventualmente se inunda y se pudre) |
+| ¿La correlación se mantiene fuera del rango estudiado? | Si más fertilizante = más soja, ¿10 veces más fertilizante = 10 veces más soja? (No: eventualmente quema el suelo) |
 | ¿Se estudió a los mismos sujetos a lo largo del tiempo? | Una diferencia entre grupos de distintas edades puede ser efecto generacional, no de envejecimiento |
 
 ---

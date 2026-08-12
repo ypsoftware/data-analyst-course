@@ -1,6 +1,6 @@
 # 3.8: Cómo defenderse de una estadística — las 5 preguntas
 
-Huff cierra su libro con una herramienta simple y devastadora: cinco preguntas. No necesitás ser estadístico para hacerlas. Solo necesitás escepticismo, sentido común y la voluntad de no tragar entero. Frente a cualquier estadística — ya sea un titular de diario, un gráfico corporativo, una afirmación política o tu propio análisis antes de entregarlo — hacete estas cinco preguntas en orden. Si alguna falla, la estadística es sospechosa. Si fallan dos, es basura.
+Frente a cualquier estadística, cinco preguntas simples y devastadoras. No necesitás ser estadístico para hacerlas. Solo necesitás escepticismo, sentido común y la voluntad de no tragar entero. Si alguna falla, la estadística es sospechosa. Si fallan dos, es basura.
 
 ```mermaid
 flowchart TD
@@ -27,14 +27,14 @@ Toda estadística tiene un autor. Y el autor rara vez es neutral.
 
 ### Qué buscar
 
-- **¿Quién pagó el estudio?** Un estudio sobre los beneficios del vino financiado por la industria vitivinícola no es necesariamente falso, pero exige un nivel de escrutinio más alto.
-- **¿Qué gana la fuente si el número sale de cierta manera?** El agente inmobiliario que te dice que el ingreso promedio del barrio es \$15,000 tiene un interés directo en que compres.
-- **¿La fuente tiene reputación de rigurosidad?** No es lo mismo la Oficina del Censo que una encuesta de Twitter.
-- **¿Hay un sesgo institucional?** Un sindicato y una patronal pueden publicar estadísticas "correctas" sobre el mismo tema que no se parecen en nada. No es que uno mienta — es que eligieron distintos promedios, distintos períodos, distintas definiciones.
+- **¿Quién pagó el estudio?** Un estudio sobre los beneficios de la yerba mate financiado por la industria yerbatera no es necesariamente falso, pero exige un nivel de escrutinio más alto.
+- **¿Qué gana la fuente si el número sale de cierta manera?** La agente inmobiliaria que te dice que el ingreso promedio del barrio es ₲ 28,000,000 tiene un interés directo en que compres.
+- **¿La fuente tiene reputación de rigurosidad?** No es lo mismo el "Instituto Nacional de Estadística" que una encuesta de WhatsApp.
+- **¿Hay un sesgo institucional?** Un sindicato y una cámara empresarial pueden publicar estadísticas "correctas" sobre el mismo tema que no se parecen en nada. No es que uno mienta — es que eligieron distintos promedios, distintos períodos, distintas definiciones.
 
 ### Ejemplo
 
-> "El consumo de cigarrillos no está relacionado con el cáncer de pulmón, según un estudio de..." — ¿quién pagó el estudio? En los años 50 y 60, la industria tabacalera financió investigaciones que convenientemente "no encontraban" la relación. El conflicto de intereses no invalida automáticamente el estudio, pero te obliga a mirar la letra chica.
+> "El consumo de bebidas energizantes no está relacionado con trastornos del sueño, según un estudio de..." — ¿quién pagó el estudio? La "Asociación de Bebidas Refrescantes" financió investigaciones que convenientemente "no encontraban" la relación. El conflicto de intereses no invalida automáticamente el estudio, pero te obliga a mirar la letra chica.
 
 ---
 
@@ -44,15 +44,15 @@ Esta pregunta va al método. Una afirmación estadística es tan buena como el p
 
 ### Qué examinar
 
-- **¿Cómo se recolectaron los datos?** ¿Encuesta telefónica? ¿Cuestionario online? ¿Datos administrativos? ¿Registros de un CRM? Cada método tiene sus sesgos.
+- **¿Cómo se recolectaron los datos?** ¿Encuesta telefónica? ¿Cuestionario online? ¿Datos administrativos? ¿Registros de un sistema de facturación? Cada método tiene sus sesgos.
 - **¿La muestra es representativa?** ¿Quién quedó afuera? ¿Cuál fue la tasa de respuesta? ¿Se usó muestreo aleatorio o fue por conveniencia?
-- **¿El tamaño de muestra es adecuado?** 12 personas no prueban nada sobre caries. 2.4 millones no salvaron al *Literary Digest* si todas eran de la misma clase social.
-- **¿Las preguntas de la encuesta son neutrales?** "¿Apoya usted la iniciativa para proteger a los niños?" no es lo mismo que "¿Apoya usted el aumento de impuestos?". Las dos pueden referirse a la misma ley.
-- **¿Quién hizo las entrevistas?** Recordá el caso de los entrevistadores blancos vs. negros: la identidad del entrevistador cambió las respuestas en hasta 40 puntos porcentuales.
+- **¿El tamaño de muestra es adecuado?** 12 personas no prueban nada sobre caries. 3,000 llamadas a teléfonos fijos no salvan una encuesta electoral si todos los jóvenes usan celular.
+- **¿Las preguntas de la encuesta son neutrales?** "¿Apoya usted el programa de protección de la niñez?" no es lo mismo que "¿Apoya usted el aumento del IVA?". Las dos pueden referirse a la misma ley.
+- **¿Quién hizo las entrevistas?** Recordá el caso de los encuestadores formales vs. informales: la apariencia del entrevistador cambió las respuestas en hasta 22 puntos porcentuales (Sección 3.1).
 
 ### Ejemplo
 
-> "El 73 % de los empleados está satisfecho con su salario." ¿Cómo se midió? Si la encuesta la hizo Recursos Humanos por correo electrónico, con el nombre del empleado visible y el gerente en copia, el 73 % probablemente significa "el 73 % tiene miedo de quejarse".
+> "El 68 % de los empleados está satisfecho con su carga horaria." ¿Cómo se midió? Si la encuesta la hizo el Departamento de Personal por correo electrónico, con el nombre del empleado visible y el jefe en copia, el 68 % probablemente significa "el 68 % tiene miedo de quejarse".
 
 ---
 
@@ -64,17 +64,17 @@ Es la pregunta más poderosa de las cinco, y la que cubre el mayor terreno. La m
 
 - **¿Falta la medida de dispersión?** Una media sin desviación estándar es una cáscara vacía.
 - **¿Falta la mediana?** En ingresos, precios, tiempos de respuesta o cualquier variable asimétrica, la media sola es engañosa.
-- **¿Falta la base del porcentaje?** "Aumentó 50 %" — ¿de cuánto a cuánto?
+- **¿Falta la base del porcentaje?** "Aumentó 60 %" — ¿de cuánto a cuánto?
 - **¿Falta el tamaño de muestra?** "El 100 % de los encuestados..." — ¿cuántos eran?
-- **¿Falta el margen de error?** Dos números que difieren en 2 puntos con un margen de error de ±5 no son distintos.
-- **¿Falta ajustar por inflación?** ¿Los dólares son nominales o reales?
+- **¿Falta el margen de error?** Dos números que difieren en 3 puntos con un margen de error de ±6 no son distintos.
+- **¿Falta ajustar por inflación?** ¿Los guaríes son nominales o reales?
 - **¿Falta ajustar por población o tamaño?** Números absolutos vs. tasas.
 - **¿Falta el rango?** El "valor normal" sin el rango normal es una fuente de ansiedad innecesaria.
-- **¿Faltan los casos excluidos?** Los pacientes que murieron, los clientes que se fueron, los aviones que no volvieron — si los datos que faltan no son aleatorios, la conclusión está viciada.
+- **¿Faltan los casos excluidos?** Los pacientes que murieron, los clientes que se fueron, los estudiantes que desertaron — si los datos que faltan no son aleatorios, la conclusión está viciada.
 
 ### Ejemplo
 
-> "Nuestra empresa creció un 20 % este año." ¿20 % en qué? ¿Ingresos? ¿Ganancias? ¿Clientes? ¿Empleados? ¿Y el año pasado había caído un 30 %? Porque si arrancaste en 100, caíste a 70, y ahora subiste a 84, técnicamente "creciste 20 % este año". Y sin embargo estás 16 % abajo del punto de partida.
+> "Nuestra empresa creció un 30 % este año." ¿30 % en qué? ¿Ingresos? ¿Ganancias? ¿Clientes? ¿Empleados? ¿Y el año pasado había caído un 40 %? Porque si arrancaste en 100, caíste a 60, y ahora subiste a 78, técnicamente "creciste 30 % este año". Y sin embargo estás 22 % abajo del punto de partida.
 
 ---
 
@@ -84,14 +84,14 @@ Esta pregunta atrapa a la **cifra semiadjunta** y al **post hoc**. El dato es re
 
 ### Señales
 
-- **El dato y la conclusión no tienen relación lógica.** "Mata 31,108 gérmenes en un tubo de ensayo" → "Cura el resfriado". No hay conexión.
-- **La conclusión va mucho más lejos que los datos.** "Los fumadores sacan peores notas" → "Fumar te hace más tonto". Los datos solo muestran correlación.
-- **Se usó un indicador que no mide lo que dice medir.** "La escuela es excelente porque sus alumnos tienen altos puntajes en los tests de ingreso" — justamente, los seleccionaron por sus altos puntajes. Es como premiar al equipo de básquet por "producir" jugadores altos.
-- **Se pasó de un dato agregado a una conclusión individual.** "La economía creció 3 %" → "A vos te está yendo mejor". La falacia ecológica: lo que vale para el promedio no vale para cada individuo.
+- **El dato y la conclusión no tienen relación lógica.** "Elimina 47,520 bacterias en placa de Petri" → "Protege a tu familia de intoxicaciones". No hay conexión.
+- **La conclusión va mucho más lejos que los datos.** "Los consumidores de energizantes sacan peores notas" → "Las bebidas energizantes te hacen menos inteligente". Los datos solo muestran correlación.
+- **Se usó un indicador que no mide lo que dice medir.** "El colegio es excelente porque sus alumnos tienen altos puntajes en el examen de ingreso" — justamente, los seleccionaron por sus altos puntajes. Es como premiar a la selección de básquet por "producir" jugadores altos.
+- **Se pasó de un dato agregado a una conclusión individual.** "La economía creció 4 %" → "A vos te está yendo mejor". La falacia ecológica: lo que vale para el promedio no vale para cada individuo.
 
 ### Ejemplo
 
-> "El 70 % de los productos tuvo menos ventas este mes, pero el 80 % de los ingresos vino de productos con más ventas." Ambos datos pueden ser ciertos simultáneamente si los productos que bajaron son los de bajo volumen y los que subieron son los más vendidos. Dos conclusiones opuestas sobre la misma realidad. Las dos "correctas" según qué unidad de análisis elijas. Wheelan lo explica con el ejemplo de los políticos debatiendo sobre educación: uno habla de escuelas, el otro de estudiantes. Cambiaron de tema sin que te dieras cuenta.
+> "El 60 % de los productos tuvo menos ventas este mes, pero el 75 % de los ingresos vino de productos con más ventas." Ambos datos pueden ser ciertos simultáneamente si los productos que bajaron son los de bajo volumen y los que subieron son los más vendidos. Dos conclusiones opuestas sobre la misma realidad. Las dos "correctas" según qué unidad de análisis elijas: uno habla de cantidad de productos, el otro de ingresos. Cambiaron de tema sin que te dieras cuenta.
 
 ---
 
@@ -102,13 +102,13 @@ La prueba de la realidad. Después de todo el análisis estadístico, confrontá
 ### Cómo aplicarla
 
 - **¿Es plausible?** Si un número contradice todo lo que sabés por experiencia, puede que estés ante un descubrimiento revolucionario... o ante una estadística mal hecha. La mayoría de las veces es lo segundo.
-- **¿Sobrevive a una verificación rápida?** Si una encuesta dice que el 90 % de la gente lava los platos inmediatamente después de comer, preguntate qué dirían tus amigos. ¿Conocés a alguien así?
-- **¿Pasó el filtro del "olfato"?** Wheelan habla de la "prueba de la realidad" (*common sense check*): si algo suena demasiado bueno (o malo) para ser verdad, probablemente no lo es.
-- **¿Las cifras son ridículas en el mundo real?** "Los precios bajaron entre un 14 % y un 220 %." (Ida Tarbell, *Historia de la Standard Oil*.) Un descuento del 220 % significaría que el vendedor te paga a vos por llevarte el producto. A menos que estemos en una liquidación sobrenatural, ese número no tiene sentido.
+- **¿Sobrevive a una verificación rápida?** Si una encuesta dice que el 95 % de la gente ordena su escritorio todos los días, preguntate qué dirían tus compañeros de trabajo. ¿Conocés a alguien así?
+- **¿Pasó el filtro del "olfato"?** La "prueba de la realidad" (*common sense check*): si algo suena demasiado bueno (o malo) para ser verdad, probablemente no lo es.
+- **¿Las cifras son ridículas en el mundo real?** "Los precios bajaron entre un 10 % y un 190 %." (Informe de la "Cámara de Comercio Regional" sobre cierta cadena de supermercados.) Un descuento del 190 % significaría que el vendedor te paga a vos por llevarte el producto. A menos que estemos en una liquidación sobrenatural, ese número no tiene sentido.
 
 ### El problema de la precisión que desafía el sentido común
 
-Huff señala una trampa relacionada: los números redondos también pueden ser falsos. "Los números redondos siempre son falsos", citaba Samuel Johnson. Pero la precisión excesiva también lo es. Si alguien te dice que "el 34.72 % de los clientes prefiere el color azul", preguntate: ¿cómo midieron eso con tanta exactitud? ¿Qué encuesta de preferencias de color produce decimales confiables?
+Una trampa relacionada: los números redondos también pueden ser falsos. Pero la precisión excesiva también lo es. Si alguien te dice que "el 37.81 % de los clientes prefiere el color verde", preguntate: ¿cómo midieron eso con tanta exactitud? ¿Qué encuesta de preferencias de color produce decimales confiables?
 
 ---
 
@@ -116,15 +116,15 @@ Huff señala una trampa relacionada: los números redondos también pueden ser f
 
 Veamos cómo aplicar las cinco preguntas juntas a un caso concreto.
 
-### El caso: "El 73 % de los empleados apoya la nueva política de retorno a la oficina"
+### El caso: "El 71 % de los empleados apoya la nueva política de trabajo híbrido en TechNova"
 
 | # | Pregunta | Análisis |
 |---|---|---|
-| 1 | ¿Quién lo dice? | Recursos Humanos, por encargo de la gerencia. Tienen interés en mostrar apoyo. |
-| 2 | ¿Cómo lo sabe? | Encuesta anónima online. Bien — pero la enviaron un viernes a las 5 PM. ¿Cuántos la vieron? |
-| 3 | ¿Qué falta? | Tasa de respuesta: 18 %. El 82 % no contestó. ¿Los que no contestaron están de acuerdo, en desacuerdo o no les importa? No sabemos. El "73 %" es el 73 % del 18 % = 13 % del total de empleados. |
-| 4 | ¿Cambiaron de tema? | La pregunta era "¿Preferís trabajar desde casa o en la oficina?" pero el comunicado habla de "apoyar la política". No es lo mismo preferir que apoyar. |
-| 5 | ¿Tiene sentido? | En una empresa donde los empleados llevan 3 años remotos, con productividad récord, ¿el 73 % realmente quiere volver? Mi olfato dice que no. |
+| 1 | ¿Quién lo dice? | La Gerencia de Talento Humano, por encargo de la dirección. Tienen interés en mostrar consenso. |
+| 2 | ¿Cómo lo sabe? | Encuesta anónima por la plataforma interna. Bien — pero la enviaron un viernes a las 6 PM. ¿Cuántos la vieron? |
+| 3 | ¿Qué falta? | Tasa de respuesta: 14 %. El 86 % no contestó. ¿Los que no contestaron apoyan, rechazan o les da igual? No sabemos. El "71 %" es el 71 % del 14 % = 10 % del total de empleados. |
+| 4 | ¿Cambiaron de tema? | La pregunta era "¿Preferís trabajar desde casa, en la oficina o una combinación?" pero el comunicado habla de "apoyar la política de trabajo híbrido". No es lo mismo preferir flexibilidad que apoyar una política específica. |
+| 5 | ¿Tiene sentido? | En una empresa donde la productividad subió durante el trabajo remoto, con empleados que ahorran 2 horas diarias de traslado, ¿el 71 % realmente quiere una política que los obligue a ir ciertos días? Mi olfato dice que no. |
 
 Resultado: el número es técnicamente correcto, pero la conclusión es basura. Sin mentir, sin falsear datos. Solo con omisiones estratégicas y un pequeño cambio de tema.
 
@@ -132,7 +132,7 @@ Resultado: el número es técnicamente correcto, pero la conclusión es basura. 
 
 ## Las 5 preguntas como hábito profesional
 
-Huff no escribió estas preguntas solo para defenderse de estadísticas ajenas. También deberías aplicarlas a **tu propio trabajo** antes de entregarlo:
+Estas cinco preguntas no son solo para defenderte de estadísticas ajenas. También deberías aplicarlas a **tu propio trabajo** antes de entregarlo:
 
 | Antes de publicar un análisis, preguntate... |
 |---|

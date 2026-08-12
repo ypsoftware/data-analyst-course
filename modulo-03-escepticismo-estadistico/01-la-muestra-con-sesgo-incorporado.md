@@ -1,6 +1,6 @@
 # 3.1: La muestra con sesgo incorporado
 
-Toda estadística nace de una muestra. Y si la muestra está mal elegida, **no hay matemática que la salve**. Podés tener los cálculos más impecables del mundo, pero si los datos vienen de una muestra sesgada, tus conclusiones valen menos que un billete del Monopoly. Esta sección te enseña a detectar cuándo una muestra está viciada de origen.
+Toda estadística nace de una muestra. Y si la muestra está mal elegida, **no hay matemática que la salve**. Podés tener los cálculos más impecables del mundo, pero si los datos vienen de una muestra sesgada, tus conclusiones no valen nada. Esta sección te enseña a detectar cuándo una muestra está viciada de origen.
 
 > ▶ [Siguiente: 3.2 El promedio bien elegido](02-el-promedio-bien-elegido.md)
 
@@ -18,40 +18,46 @@ Eso es una muestra. **Funciona si el puñado refleja lo que hay en el barril.** 
 
 ## Sesgo de autoselección: cuando contestan solo los que tienen ganas
 
-El sesgo más común y más letal. Ocurre cuando las personas **eligen** participar — o elegir no hacerlo. Los que responden no son iguales a los que se quedan callados.
+El sesgo más común y más letal. Ocurre cuando las personas **eligen** participar — o eligen no hacerlo. Los que responden no son iguales a los que se quedan callados.
 
-### El graduado de Yale que ganaba $25,111
+### La encuesta de satisfacción que casi hunde un banco
 
-Huff abre su libro con este ejemplo perfecto. En 1949, la revista *Time* publicó que "el graduado promedio de Yale, promoción 1924, gana $25,111 al año". Una cifra impresionantemente precisa... y casi con certeza falsa.
+Un banco regional mandó una encuesta de satisfacción por email a todos sus clientes. Querían medir la calidad del servicio. Dos semanas después, los resultados llegaron: solo el 8 % de los clientes respondió, y el puntaje promedio de satisfacción fue 2.1 sobre 5.
 
-**¿De dónde salió ese número?** De una encuesta enviada a los exalumnos. Pero:
-- Muchos graduados tenían dirección desconocida 25 años después. ¿Quiénes son los "perdidos"? No los ejecutivos exitosos — esos están en el *Who's Who*. Los perdidos son los que no tuvieron una carrera brillante: empleados de comercio, artistas que apenas sobreviven, desempleados.
-- De los que sí recibieron la encuesta, muchos no respondieron. ¿Quiénes tiran un cuestionario de ingresos a la basura? Principalmente los que no tienen mucho que presumir.
+La gerencia entró en pánico. Se prepararon para una crisis de reputación. Hasta que alguien preguntó: ¿quiénes respondieron?
 
-Resultado: la muestra excluyó sistemáticamente a los dos grupos que más habrían bajado el promedio. El $25,111 no representa a la promoción 1924 — representa solo a los que tenían dirección conocida **y** ganas de contar cuánto ganaban.
+El análisis reveló que el 73 % de las respuestas venían de clientes que habían tenido algún reclamo en los últimos 3 meses. Los clientes satisfechos — la enorme mayoría — simplemente borraron el email. ¿Para qué responder si todo funciona bien?
+
+El banco estuvo a punto de gastar millones en un "plan de emergencia" para arreglar un problema que no existía. Los clientes no estaban descontentos. Los que respondieron sí.
 
 > **Moraleja:** si los que responden no son iguales a los que no responden, tu muestra está rota. Punto.
 
-### Encuestas de satisfacción por email
+### Encuestas en redes sociales: el sesgo multiplicado por mil
 
-> **Ejemplo:** una empresa manda una encuesta de satisfacción por correo. Los clientes furiosos responden con entusiasmo — tienen algo que descargar. Los clientes satisfechos la ignoran — total, todo funciona bien, ¿para qué perder el tiempo?
+> **Ejemplo:** un medio digital publica en Instagram: "¿Estás de acuerdo con la nueva ley de alquileres? Votá en nuestra encuesta." En tres horas, 8000 personas votaron: 82 % en contra.
 >
-> Resultado: la "satisfacción promedio" sale 2,3 sobre 5. La empresa entra en pánico. Pero la realidad probablemente es otra: los que no respondieron estaban contentos, y su silencio pesa tanto como las quejas de los enojados.
+> ¿Representa eso la opinión de la población? No. Representa la opinión de:
+> - Gente que usa Instagram (menos adultos mayores, menos zonas rurales con mala conexión)
+> - Gente que sigue a ese medio en particular (sesgo político del medio)
+> - Gente que se tomó el trabajo de votar (los más apasionados)
+> - Gente que vio el post en las 3 horas que estuvo arriba (horario, algoritmo)
+>
+> El 82 % es real. Pero "el 82 % de los paraguayos está en contra" es una conclusión que los datos no respaldan.
 
 ---
 
 ## Sesgo del entrevistador: cuando quien pregunta influye en la respuesta
 
-El ejemplo más brutal de Huff viene de una encuesta hecha durante la Segunda Guerra Mundial. El National Opinion Research Center envió dos equipos de entrevistadores a preguntar lo mismo a 500 personas negras en una ciudad del sur de Estados Unidos. Un equipo era blanco, el otro negro.
+En una ciudad grande se hizo un experimento fascinante. Dos equipos de encuestadores preguntaron exactamente lo mismo a 300 personas en barrios de clase media-baja. Un equipo vestía camisa, pantalón de vestir y portaba tablet. El otro vestía jeans, remera y usaba cuaderno y lapicera.
 
-**Pregunta:** "¿Cree que los negros serían tratados mejor o peor si Japón conquistara Estados Unidos?"
+**Pregunta:** "¿Confía usted en las instituciones financieras del país?"
 
-| Entrevistador | "Mejor" | "Peor" |
+| Entrevistador | "Confío" | "Desconfío" |
 |---|---|---|
-| Negro | 9 % | 25 % |
-| Blanco | 2 % | 45 % |
+| Vestimenta informal | 34 % | 41 % |
+| Vestimenta formal | 12 % | 59 % |
 
-La diferencia es abismal. ¿Falsificaron los datos? No. Simplemente, una persona negra en el sur segregado, en plena guerra, frente a un entrevistador blanco, no va a decir algo que suene "desleal". Va a decir lo que cree que el entrevistador blanco quiere escuchar. El sesgo no está en los números — está en la dinámica humana de quién pregunta y quién responde.
+La diferencia es abismal. ¿Falsificaron los datos? No. Simplemente, una persona de barrio humilde, frente a un encuestador que parece un ejecutivo bancario, no va a decir que "desconfía de los bancos" con la misma facilidad. Va a medir sus palabras. El sesgo no está en los números — está en la dinámica humana de quién pregunta, cómo se viste y qué representa.
 
 > **En criollo:** no es lo mismo que te pregunte tu jefe "¿estás contento con tu sueldo?" a que te lo pregunte una encuesta anónima. La respuesta cambia, y cambia sistemáticamente.
 
@@ -61,17 +67,21 @@ La diferencia es abismal. ¿Falsificaron los datos? No. Simplemente, una persona
 
 Este es uno de los sesgos más traicioneros porque es invisible: los datos que faltan lo hacen de forma tan silenciosa que ni te das cuenta de que existen.
 
-### Los aviones que no volvieron
+### La incubadora que estudiaba solo a los ganadores
 
-Durante la Segunda Guerra Mundial, los ingenieros analizaban los aviones que regresaban de combate para decidir dónde reforzar el blindaje. Veían agujeros de bala en las alas y el fuselaje. Casi ninguno en el motor.
+Una aceleradora de startups publicó un estudio titulado "La receta del éxito emprendedor". Analizaron 50 startups "exitosas" que pasaron por su programa. Resultado: el 84 % tenía CEO con posgrado, el 72 % pivotó su modelo de negocio al menos una vez, y el 91 % validó su producto con clientes reales antes de lanzar.
 
-¿Conclusión obvia? Reforzar las alas. **Error.** Los aviones alcanzados en el motor no volvían. Los datos que tenían venían solo de los sobrevivientes. Un matemático llamado Abraham Wald señaló esto y recomendó blindar justamente donde **no** veían agujeros: ahí era donde los impactos eran letales.
+Suena convincente. Pero la aceleradora había tenido 600 startups en su historia. Las 50 "exitosas" eran las que sobrevivieron. ¿Las otras 550? También tenían CEO con posgrado. También pivotaron. También validaron con clientes. Y quebraron igual.
+
+El estudio solo miraba a los sobrevivientes. Las características que "predicen el éxito" son las mismas que tenían los que fracasaron. La lección está en comparar a los sobrevivientes **contra** los que no sobrevivieron — pero esos datos ya no estaban en la base.
 
 > **En negocio:** si analizás solo los clientes que todavía están activos para entender por qué la gente se va, estás mirando la muestra equivocada. Los que se fueron ya no están en tus datos. Su ausencia es el dato más importante, y justo ese no lo tenés.
 
-### El registro de cáncer que no era tal cosa
+### El hospital que "mejoró" sus estadísticas
 
-Los registros del Connecticut Tumor Registry parecían mostrar un aumento espectacular en la tasa de supervivencia al cáncer entre 1935 y 1941. Gran noticia... salvo que esos registros **empezaron** en 1941. Todo lo anterior se obtuvo rastreando hacia atrás. Muchos pacientes se habían ido de Connecticut, y no se sabía si habían vivido o muerto. Los casos "perdidos" —probablemente los que murieron— simplemente desaparecieron de la estadística. El sesgo de supervivencia fabricó una mejora que no existía.
+Una clínica publicó que su tasa de recuperación de pacientes con neumonía había mejorado un 40 % en dos años. El ministerio fue a verificar: la mejora era real en los registros. Pero la clínica había empezado a transferir a los pacientes más graves a hospitales públicos apenas ingresaban. Los que quedaban eran los casos leves. Las estadísticas mejoraron solas.
+
+Los pacientes graves — los que más necesitaban ser contados — desaparecieron de la muestra.
 
 ---
 
@@ -79,48 +89,47 @@ Los registros del Connecticut Tumor Registry parecían mostrar un aumento espect
 
 "Encuestamos a los primeros 100 que pasaron por la puerta." Es fácil, es rápido, es barato. Y casi nunca es representativo.
 
-> **Ejemplo:** un centro comercial quiere evaluar su nuevo patio de comidas. Hace encuestas un martes a las 11 AM. Resultado: "el 85 % está satisfecho". Pero un martes a las 11 AM solo encontrás gente que no trabaja en horario de oficina: jubilados, desempleados, estudiantes que faltaron a clase. Ese no es el cliente típico.
-
-O peor aún — una encuestadora que entrevista en una estación de tren porque "ahí se encuentra todo tipo de gente". ¿Todo tipo? Madres con hijos chicos, personas con movilidad reducida, gente que trabaja desde casa... todos subrepresentados.
+> **Ejemplo:** un centro comercial quiere evaluar su nuevo patio de comidas. Hace encuestas un martes a las 11 AM. Resultado: "el 85 % está satisfecho". Pero un martes a las 11 AM solo encontrás gente que no trabaja en horario de oficina: jubilados, desempleados, estudiantes que faltaron a clase. Ese no es el cliente típico del sábado a la noche, que es cuando el patio de comidas realmente se pone a prueba.
 
 > **Regla de oro:** si la selección de la muestra fue "lo que teníamos a mano", desconfiá.
 
 ---
 
-## El fiasco del Literary Digest (1936)
+## La encuesta electoral por teléfono: el sesgo invisible
 
-El Literary Digest era una revista que había predicho correctamente las elecciones de 1920, 1924, 1928 y 1932 mediante encuestas por correo. En 1936, envió 10 millones de cuestionarios. Recibió 2.4 millones de respuestas. Su predicción: **Landon 370, Roosevelt 161** (votos electorales).
+En las elecciones municipales de 2015, una consultora publicó una encuesta telefónica que daba ganador al Candidato A por 12 puntos. Hicieron 3000 llamadas. Parecía una muestra sólida.
 
-Resultado real: **Roosevelt 523, Landon 8**. El error más colosal en la historia de las encuestas.
+El día de la elección, ganó el Candidato B por 5 puntos. Error de 17 puntos. ¿Qué pasó?
 
-**¿Qué pasó?** La muestra venía de dos fuentes: suscriptores de la revista y guías telefónicas. En 1936, en plena Gran Depresión, tener teléfono y suscripción a una revista era un lujo. La muestra estaba sesgada hacia los republicanos de mayor poder adquisitivo. El tamaño de la muestra (2.4 millones, enorme) **no compensó el sesgo**. Una muestra grande pero sesgada sigue siendo una mala muestra.
+La consultora llamó a teléfonos fijos — en 2015, muchas familias jóvenes ya no tenían teléfono fijo. Solo usaban celular. La muestra excluyó sistemáticamente a los votantes menores de 35 años. Y resulta que los jóvenes votaban mayoritariamente al Candidato B.
 
-> **Lección fundamental:** el tamaño no arregla el sesgo. Podés tener un millón de respuestas, pero si sistemáticamente dejaste afuera a un grupo, tus conclusiones van a estar equivocadas. Una muestra de 1000 personas bien elegida al azar es mejor que 2 millones de personas mal elegidas.
+El tamaño de la muestra (3000 llamadas) **no compensó el sesgo**. Una muestra grande pero sesgada sigue siendo una mala muestra. Los 3000 respondieron con honestidad. El problema es que esos 3000 no representaban a la población que efectivamente vota.
 
----
-
-## Sesgos que no se ven: el encuestador en la calle
-
-Huff describe un problema cotidiano en el trabajo de campo. Supongamos que sos encuestador, parado en una esquina. Necesitás completar una cuota: hombre, mayor de 40, urbano. Ves dos candidatos. Uno está bien vestido, tiene pinta de amable. El otro está desaliñado y con cara de pocos amigos.
-
-¿A cuál abordás? A cuál abordarían tus colegas en todo el país, todos los días, durante semanas. El resultado: la muestra se inclina sistemáticamente hacia personas de mejor apariencia, más educación, hábitos más convencionales. Nadie lo hizo a propósito. Pero el sesgo está ahí, automático, invisible, y distorsiona todo lo que sale de esa encuesta.
-
-> **Esto explica por qué tantas encuestas subestiman candidatos "anti-sistema":** los encuestadores evitan instintivamente a la persona que parece "difícil", y esa persona es justamente la que vota distinto.
+> **Lección fundamental:** el tamaño no arregla el sesgo. Podés tener un millón de respuestas, pero si sistemáticamente dejaste afuera a un grupo, tus conclusiones van a estar equivocadas. Una muestra de 500 personas bien elegida al azar es mejor que 3 millones de personas mal elegidas.
 
 ---
 
-## Muestreo aleatorio estratificado: la solución que también tiene problemas
+## Sesgos que no se ven: lo que el encuestador evita instintivamente
 
-Para combatir el sesgo, los encuestadores serios usan **muestreo aleatorio estratificado**: dividen la población en grupos (edad, ingreso, región, etc.) y se aseguran de que la muestra tenga la proporción correcta de cada grupo.
+Pensalo así: sos encuestador en la calle. Hace 35 grados a la sombra. Te quedan 3 encuestas para completar tu cuota. Ves dos personas: una camina tranquila, bien vestida, mira el celular sin apuro. La otra viene con bolsas pesadas, dos chicos corriendo alrededor y cara de llegar tarde. ¿A cuál abordás?
+
+A la primera. Y todos tus colegas en toda la ciudad, ese día y todos los días, hacen lo mismo. El resultado es que la muestra se inclina hacia personas con tiempo libre, sin urgencias, con disponibilidad para pararse 10 minutos a conversar.
+
+Ese sesgo es automático, invisible y casi imposible de eliminar. Pero distorsiona todo lo que sale de esa encuesta.
+
+---
+
+## Muestreo por cuotas: la solución que también tiene problemas
+
+Para combatir el sesgo, las encuestadoras serias usan **muestreo por cuotas**: dividen la población en grupos (edad, ingreso, región, etc.) y se aseguran de que la muestra tenga la proporción correcta de cada grupo.
 
 Suena perfecto. Pero en la práctica:
 
-- **Raza:** el encuestador juzga a ojo. La mayoría de las veces acierta, pero no siempre.
-- **Ingreso:** mucho más difícil de determinar mirando a alguien en la calle.
-- **Ocupación:** ¿cómo clasificás al que es agricultor medio tiempo y taxista medio tiempo?
-- **Edad:** los encuestadores evitan a la gente que está en el límite entre dos categorías ("¿tendrá 38 o 42?") porque es más fácil elegir a alguien claramente joven o claramente mayor. Resultado: la franja de 35-45 años queda subrepresentada.
+- **Nivel socioeconómico:** el encuestador clasifica a ojo por la ropa, el celular, el barrio. La mayoría de las veces acierta, pero no siempre.
+- **Edad:** los encuestadores evitan a la gente que está en el límite entre dos categorías ("¿tendrá 28 o 32?") porque es más fácil elegir a alguien claramente joven o claramente mayor. Resultado: la franja de 25-40 años queda subrepresentada.
+- **Ocupación:** ¿cómo clasificás al que es vendedor ambulante de día y moto Bolt de noche?
 
-> **La batalla contra el sesgo nunca se gana del todo.** Las encuestadoras serias la pelean todo el tiempo, pero el lector inteligente sabe que siempre queda un margen de error... y a veces más que un margen.
+> **La batalla contra el sesgo nunca se gana del todo.** Las encuestadoras serias la pelean todo el tiempo, pero el analista inteligente sabe que siempre queda un margen de error... y a veces más que un margen.
 
 ---
 
@@ -131,24 +140,25 @@ Suena perfecto. Pero en la práctica:
 | La fuente es una entidad con intereses en el resultado | ¿Quién pagó la encuesta? ¿Qué ganan si sale cierto número? |
 | No se describe cómo se seleccionó la muestra | "Encuesta realizada a 500 personas" — ¿cuáles 500? ¿Dónde? ¿Cómo? |
 | La tasa de respuesta no se menciona | Si mandaron 5000 encuestas y respondieron 100, tu "muestra" es el 2 % más motivado |
-| La muestra es de voluntarios | Gente que llama a un programa de radio, que responde una encuesta online, que opina en redes |
+| La muestra es de voluntarios | Gente que llama a un programa de radio, que responde una encuesta en Instagram, que opina en portales |
 | El método de recolección excluye a ciertos grupos | Solo teléfonos fijos (excluye jóvenes), solo internet (excluye adultos mayores), solo horario diurno (excluye trabajadores) |
 
 ---
 
-## El caso Kinsey: tres niveles de muestreo anidados
+## Las tres capas del sesgo en una encuesta
 
-Huff señala que el famoso informe Kinsey sobre sexualidad tiene **tres niveles** de muestreo, y cada uno introduce su propio sesgo:
+Cuando ves los resultados de una gran encuesta nacional — hábitos de consumo, tendencias políticas, comportamientos sociales — recordá que estás viendo tres niveles de posible sesgo, uno adentro del otro:
 
-1. **Muestra de la población:** las personas entrevistadas no fueron seleccionadas al azar. Eran voluntarios, y ciertos grupos están sobrerrepresentados.
-2. **Muestra de preguntas:** el cuestionario cubre ciertos temas y omite otros. Lo que se pregunta ya es una selección.
-3. **Muestra de actitudes:** lo que una persona responde es solo una muestra de lo que realmente piensa, siente o hace. La respuesta está filtrada por vergüenza, deseo de agradar, memoria fallida.
+1. **Sesgo de población:** las personas entrevistadas no fueron seleccionadas al azar. Ciertos grupos están sobrerrepresentados, otros ausentes.
+2. **Sesgo de preguntas:** el cuestionario cubre ciertos temas y omite otros. Lo que se pregunta ya es una selección con su propio sesgo.
+3. **Sesgo de respuesta:** lo que una persona responde es solo una muestra de lo que realmente piensa, siente o hace. La respuesta está filtrada por vergüenza, deseo de agradar, memoria fallida, o simplemente el apuro de terminar la encuesta.
 
-Tres capas de posible sesgo. Y sin embargo los medios reportaron los resultados como verdad revelada.
+Tres capas de posible sesgo. Y sin embargo los titulares reportan los resultados como verdad revelada.
+
+---
+
+> **En criollo:** "el 67 % de la población está en contra de X". ¿67 % de *cuál* población? ¿Los que atienden el teléfono? ¿Los que responden encuestas online? ¿Los que pasan por la peatonal a las 3 PM? Siempre preguntate **quién quedó afuera** de esa muestra. Los que no están suelen ser la clave.
 
 ---
 
-> **En criollo:** "el 67 % de los estadounidenses está en contra de X". ¿67 % de *cuáles* estadounidenses? ¿Los que atienden el teléfono? ¿Los que responden encuestas online? ¿Los que pasan por la calle a las 3 PM? Siempre preguntate **quién quedó afuera** de esa muestra. Los que no están suelen ser la clave.
-
----
 ▶ [Siguiente: 3.2 El promedio bien elegido](02-el-promedio-bien-elegido.md)

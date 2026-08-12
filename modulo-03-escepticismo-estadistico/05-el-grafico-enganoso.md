@@ -10,27 +10,27 @@ Un gráfico puede decir la verdad... y sin embargo mentir. No en los números �
 
 Es el truco más común y el más efectivo. Consiste en cortar el eje vertical para que una diferencia mínima parezca enorme.
 
-> **Ejemplo:** ventas mensuales de dos productos:
-> - Producto A: \$98,200
-> - Producto B: \$99,100
+> **Ejemplo:** ventas mensuales de dos sucursales de "Supermercados El Roble":
+> - Sucursal Centro: ₲ 145,000,000
+> - Sucursal Norte: ₲ 147,500,000
 >
-> Diferencia real: menos del 1 %.
+> Diferencia real: menos del 2 %.
 
 ```
-Eje Y desde 0:              Eje Y desde 98,000:
-100k  ██ ██                  99.2k        ██
- 50k  ██ ██                  98.8k  ██
-  0k  ██ ██                  98.4k  ██
-      A   B                  98.0k  ██
-                                   A   B
+Eje Y desde 0:               Eje Y desde 144,000,000:
+150M  ██ ██                   147.5M            ██
+100M  ██ ██                   146.0M      ██
+ 50M  ██ ██                   145.0M      ██
+  0M  ██ ██                   144.0M      ██
+      C   N                          C   N
 ```
 
-En el gráfico de la izquierda, las barras son prácticamente iguales. En el de la derecha, la barra B parece el doble o el triple de A. El dato es el mismo. La percepción no.
+En el gráfico de la izquierda, las barras son prácticamente iguales. En el de la derecha, la barra N parece el doble o el triple de C. El dato es el mismo. La percepción no.
 
 **¿Siempre está mal truncar?** No necesariamente. Si estás graficando temperaturas corporales humanas — un rango relevante de 35 °C a 42 °C — arrancar desde 0 °C es ridículo. En ese contexto la diferencia entre 37 °C y 39 °C es una fiebre alta vs. normal, y **merece** verse. La clave está en dos cosas:
 
-1. **No truncar para exagerar.** Si truncás el eje para hacer que una diferencia del 0.8 % parezca una crisis, estás manipulando.
-2. **Si truncás, avisá.** Un eje que arranca en 98,000 debe tener una marca visual clara — un quiebre, una línea más gruesa, una anotación — que indique que no empieza en cero.
+1. **No truncar para exagerar.** Si truncás el eje para hacer que una diferencia del 1.7 % parezca una crisis, estás manipulando.
+2. **Si truncás, avisá.** Un eje que arranca en 144,000,000 debe tener una marca visual clara — un quiebre, una línea más gruesa, una anotación — que indique que no empieza en cero.
 
 ---
 
@@ -38,31 +38,31 @@ En el gráfico de la izquierda, las barras son prácticamente iguales. En el de 
 
 Una barra representa una cantidad. Dos barras, el doble de altas, representan el doble. Hasta ahí, todo bien.
 
-Pero cuando convertís una barra en un **objeto tridimensional** (una bolsa de dinero, una vaca, una persona, un edificio), el problema estalla. Si duplicás la altura, también duplicás el ancho... y la profundidad. Tu ojo percibe el doble de alto, el doble de ancho y el doble de profundo. Resultado: el objeto parece **ocho veces más grande** (2 × 2 × 2).
+Pero cuando convertís una barra en un **objeto tridimensional** (una bolsa de dinero, una bolsa de cemento, una persona, un silo), el problema estalla. Si duplicás la altura, también duplicás el ancho... y la profundidad. Tu ojo percibe el doble de alto, el doble de ancho y el doble de profundo. Resultado: el objeto parece **ocho veces más grande** (2 × 2 × 2).
 
-### Las bolsas de dinero: \$30 vs. \$60
+### Las bolsas de cemento: 12 mil vs. 24 mil
 
-Huff lo explica con un ejemplo demoledor. Querés comparar el salario semanal de un carpintero estadounidense (\$60) con el de un carpintero de Rotundia (\$30). La diferencia real es **2 a 1**.
+Querés comparar el salario mensual de un obrero industrial (₲ 4,800,000) con el de un obrero agrícola (₲ 2,400,000). La diferencia real es **2 a 1**.
 
-Hacés un pictograma: una bolsa de dinero para Rotundia, dos bolsas para EE.UU. Correcto y honesto.
+Hacés un pictograma: una bolsa de cemento para el agrícola, dos bolsas para el industrial. Correcto y honesto.
 
 Pero si en vez de dos bolsas hacés **una sola bolsa el doble de alta**, el área en la página es **4 veces** mayor (2×2). Y como tu cerebro interpreta la bolsa como un objeto 3D, el volumen percibido es **8 veces** mayor (2×2×2).
 
 El dato sigue diciendo 2×. Tu cerebro percibe 8×. La impresión que queda es la del cerebro, no la del dato.
 
-> **Newsweek** hizo exactamente esto con bolsas de dinero. **El Instituto Americano del Hierro y el Acero** lo hizo con altos hornos, mostrando un horno de los años 40 que parecía **tres** veces más grande que el de los años 30, cuando la diferencia real era de 1.4×. "Casi uno y medio" convertido visualmente en "tres".
+> La revista "Negocios Hoy" hizo exactamente esto con bolsas de dinero comparando salarios. La "Cámara de la Construcción" lo hizo con camiones de carga, mostrando uno actual que parecía **tres** veces más grande que el de hace una década, cuando la diferencia real era de 1.3×. "Casi uno y medio" convertido visualmente en "tres".
 
-### Las vacas que crecieron
+### Los silos que crecieron
 
-Huff muestra otro ejemplo brillante: entre 1860 y 1936, la cantidad de vacas lecheras en EE.UU. pasó de 8 millones a 25 millones. Un aumento real de 3×. Si dibujás una vaca de 1936 tres veces más alta que la de 1860, el lector apurado puede concluir que **las vacas son más grandes ahora**. No que hay más — que son más grandes.
+Entre 1995 y 2025, la capacidad de almacenamiento de granos del país pasó de 6 millones a 22 millones de toneladas. Un aumento real de 3.7×. Si dibujás un silo de 2025 casi cuatro veces más alto que el de 1995, el lector apurado puede concluir que **los silos son más altos ahora**. No que hay más — que son más altos. Y el lector se va con una imagen mental completamente equivocada de lo que cambió.
 
 ---
 
 ## El "gee-whiz graph": impresiona pero no informa
 
-Huff bautizó así a un tipo de gráfico que ves en todas partes: muchos efectos visuales, brillos, sombras, colores flúor, degradados, íconos gigantes... y cero sustancia. Líneas que trepan como cohetes pero no tienen números en los ejes. Barras que impresionan pero no podés saber si representan millones o centavos.
+Este tipo de gráfico se ve en todas partes: muchos efectos visuales, brillos, sombras, colores flúor, degradados, íconos gigantes... y cero sustancia. Líneas que trepan como cohetes pero no tienen números en los ejes. Barras que impresionan pero no podés saber si representan millones o centavos.
 
-> **Ejemplo real de Huff:** un gráfico en la revista *Fortune* — una publicación para ejecutivos serios — mostraba la tendencia ascendente del negocio de una agencia de publicidad. La línea subía de manera impresionante. Pero **los ejes no tenían números.** Con total honestidad, esa línea podía representar un crecimiento explosivo (facturación duplicándose) o un crecimiento microscópico (un par de dólares más al año).
+> **Ejemplo clásico:** un gráfico en la revista "Negocios Hoy" — una publicación para ejecutivos — mostraba la tendencia ascendente del negocio de una consultora de marketing. La línea subía de manera impresionante. Pero **los ejes no tenían números.** Con total honestidad, esa línea podía representar un crecimiento explosivo (facturación triplicándose) o un crecimiento microscópico (un par de millones más al año).
 
 **Regla:** si un gráfico no tiene escalas numéricas en los ejes, no es un gráfico — es un dibujo. Tratalo como tal.
 
@@ -78,13 +78,13 @@ Un gráfico de torta en 3D tiene las porciones del fondo visualmente más chicas
 
 ## El mapa que oscurece en vez de iluminar
 
-Los mapas son una categoría especial de gráfico engañoso. Huff dedica una sección entera a un ejemplo clásico: el mapa de "La Sombra Que Oscurece" distribuido por el First National Bank de Boston.
+Los mapas son una categoría especial de gráfico engañoso. Un ejemplo clásico: el mapa de "La Sombra Que Oscurece" distribuido por "Banco del Horizonte".
 
-El mapa sombreaba los estados al oeste del Mississippi para mostrar que el gasto del gobierno federal igualaba el ingreso total de la población de esos estados. La idea era asustar: ¡mirá cuánto territorio "se come" el gobierno!
+El mapa sombreaba los departamentos al norte del río para mostrar que el gasto del gobierno central igualaba el ingreso total de la población de esos departamentos. La idea era asustar: ¡mirá cuánto territorio "se come" el gobierno!
 
-El truco: los estados sombreados son **enormes en área pero chicos en población**. Ocupan mucho en el mapa porque los estados del oeste son grandes, pero tienen poca gente. Si el banco hubiera querido ser honesto, habría sombreado un conjunto de estados con **área total proporcional a su ingreso total**, como Nueva York más algunos vecinos. Pero ese mapa habría sido mucho menos impresionante.
+El truco: los departamentos sombreados son **enormes en área pero chicos en población**. Ocupan mucho en el mapa porque los departamentos del norte son grandes geográficamente, pero tienen poca gente. Si el banco hubiera querido ser honesto, habría sombreado un conjunto de distritos con **área total proporcional a su ingreso total**, como el área metropolitana más algunos vecinos. Pero ese mapa habría sido mucho menos impresionante.
 
-> **Doble engaño:** los diarios y revistas que reproducían este mapa sabían que era engañoso. El libro *Graphic Presentation*, un texto de referencia clásico, ya lo había denunciado como ejemplo de mapa deshonesto. Lo reprodujeron igual. Porque un mapa que asusta vende más que uno que informa.
+> **Doble engaño:** los diarios y revistas que reproducían este mapa sabían que era engañoso. Los libros de texto de visualización de datos ya lo habían denunciado como ejemplo de mapa deshonesto. Lo reprodujeron igual. Porque un mapa que asusta vende más que uno que informa.
 
 ---
 
@@ -104,7 +104,7 @@ Una escala logarítmica es perfectamente legítima para ciertos tipos de datos (
 
 Algunos gráficos comparan dos variables con escalas tan distintas que necesitás dos ejes Y (izquierdo y derecho). Esto es válido, pero peligroso: si manipulás las escalas de los dos ejes, podés hacer que dos curvas se crucen o se separen a voluntad.
 
-> **Ejemplo:** un gráfico con "salarios" (eje izquierdo, \$0-\$100K) y "ganancias del CEO" (eje derecho, \$0-\$50M). Si comprimís el eje izquierdo y expandís el derecho, las curvas pueden mostrar lo que vos quieras: que los salarios crecen más que las ganancias, o al revés.
+> **Ejemplo:** un gráfico de la "Secretaría de Desarrollo Económico" con "salarios medios" (eje izquierdo, ₲ 0–₲ 8M) y "ganancias empresariales" (eje derecho, ₲ 0–₲ 3,000M). Si comprimís el eje izquierdo y expandís el derecho, las curvas pueden mostrar lo que vos quieras: que los salarios crecen más que las ganancias, o al revés.
 
 ---
 
@@ -127,8 +127,8 @@ A veces lo más honesto es **no hacer un gráfico**. Si tenés tres o cuatro nú
 
 > | Trimestre | Ventas | Margen |
 > |---|---|---|
-> | Q1 | \$2.4M | 12 % |
-> | Q2 | \$2.6M | 14 % |
+> | Q1 | ₲ 3.8M | 13 % |
+> | Q2 | ₲ 4.1M | 15 % |
 
 Decidir **no** graficar también es una decisión de diseño. Y a veces es la correcta.
 

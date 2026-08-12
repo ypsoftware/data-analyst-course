@@ -13,27 +13,27 @@
 ---
 
 ### Pregunta 1 (Sección 3.1)
-La revista *Time* publicó que "el graduado promedio de Yale, promoción 1924, gana \$25,111 al año". ¿Cuál era el principal problema con esta estadística?
+Un banco envía una encuesta de satisfacción por email. Solo responde el 8% de los clientes, y la satisfacción promedio es 2.1 sobre 5. Al investigar, descubren que el 73% de las respuestas vienen de clientes que tuvieron un reclamo reciente. ¿Cuál es el principal problema con esta estadística?
 
 A) La media se usó en vez de la mediana, inflando el resultado
-B) La muestra excluía sistemáticamente a los graduados con menores ingresos (direcciones desconocidas y quienes no respondieron)
-C) Los graduados mintieron sobre sus ingresos en la encuesta
+B) La muestra tiene sesgo de autoselección: los clientes descontentos respondieron mucho más que los satisfechos
+C) Los clientes mintieron en sus respuestas
 D) El promedio se calculó sobre una muestra de solo 12 personas
 
 ---
 
 ### Pregunta 2 (Sección 3.1)
-¿Por qué el tamaño de una muestra **no** compensa el sesgo, como demostró el fiasco del *Literary Digest* en 1936?
+Una encuestadora política hizo 3000 llamadas a teléfonos fijos para predecir una elección. Dio ganador al Candidato A por 12 puntos, pero ganó el Candidato B por 5 puntos. ¿Por qué falló tan estrepitosamente?
 
-A) Porque los errores de muestreo se multiplican con muestras grandes
-B) Porque 2.4 millones de respuestas no alcanzan para una población de 130 millones
-C) Porque si la muestra está sistemáticamente sesgada, una muestra más grande simplemente confirma el sesgo con más precisión
-D) Porque las encuestas por correo siempre tienen errores de transcripción
+A) Porque 3000 personas no alcanzan para predecir una elección
+B) Porque las personas mienten en las encuestas políticas
+C) Porque la muestra excluía sistemáticamente a los votantes jóvenes, que no tienen teléfono fijo y votaban mayoritariamente al Candidato B
+D) Porque el margen de error de 3000 encuestas siempre es mayor a 10 puntos
 
 ---
 
 ### Pregunta 3 (Sección 3.1)
-Durante la Segunda Guerra Mundial, los ingenieros analizaban los aviones que volvían de combate para decidir dónde reforzar el blindaje. Veían agujeros en las alas y el fuselaje, pero no en el motor. ¿Qué fenómeno ilustra este caso?
+Una aceleradora de startups publica un estudio de "la receta del éxito emprendedor" analizando 50 startups exitosas de su programa. Pero la aceleradora tuvo 600 startups en total. Las 550 que quebraron no fueron analizadas. ¿Qué fenómeno ilustra este caso?
 
 A) Sesgo de autoselección
 B) Sesgo de muestreo por conveniencia
@@ -43,21 +43,21 @@ D) Sesgo del entrevistador
 ---
 
 ### Pregunta 4 (Sección 3.2)
-Un agente inmobiliario le dice a un comprador que "el ingreso promedio del barrio es \$15,000" y un año después al mismo comprador, ahora miembro de una asociación de contribuyentes, le dice que "el ingreso promedio es apenas \$3,500". ¿Cuál es la explicación más probable?
+En el barrio Villa del Parque hay 20 familias de ingresos bajos (Gs. 2 a 5 millones) y 3 empresarios que declaran Gs. 80 millones al mes. ¿Por qué la media de ingresos del barrio (Gs. 14 millones) es engañosa?
 
-A) Los ingresos del barrio cayeron drásticamente en un año
-B) La primera vez usó la media (inflada por millonarios) y la segunda usó la mediana (que refleja mejor al residente típico)
-C) La primera vez incluyó el ingreso de las empresas y la segunda solo el de las personas
-D) La primera vez usó dólares reales y la segunda nominales
+A) Porque los datos del barrio están desactualizados
+B) Porque los 3 empresarios extremos inflan la media, y la mediana (Gs. 3.5 millones) representa mejor al residente típico
+C) Porque los ingresos se declararon en guaraníes en vez de dólares
+D) Porque se usó la moda en vez de la mediana
 
 ---
 
 ### Pregunta 5 (Sección 3.2)
-Un nuevo medicamento contra el cáncer "aumenta la mediana de supervivencia en solo 2 semanas". Sin embargo, el 40 % de los pacientes se cura completamente y vive décadas. ¿Qué está pasando?
+Un medicamento experimental "aumenta la mediana de supervivencia en solo 3 semanas". Sin embargo, el 35 % de los pacientes se cura completamente y vive décadas. ¿Qué está pasando?
 
 A) La mediana es incorrecta — el cálculo está mal hecho
 B) La mediana, al no ser sensible a la magnitud de los valores extremos, oculta que una minoría sustancial de pacientes se beneficia enormemente
-C) El 40 % es un error de muestreo: con una muestra más grande ese porcentaje desaparecería
+C) El 35 % es un error de muestreo que desaparecería con más pacientes
 D) La mediana y la media siempre dan el mismo resultado, así que los datos son contradictorios
 
 ---
@@ -73,22 +73,22 @@ D) La estacionalidad del negocio
 ---
 
 ### Pregunta 7 (Sección 3.3)
-Una publicidad anuncia: "Usuarios reportan 23 % menos caries con nuestra pasta dental. Resultados certificados por laboratorio independiente." En letra chica dice que el grupo de prueba fue de 12 personas. ¿Por qué es problemático este tamaño de muestra?
+Una publicidad anuncia: "Usuarios reportan 27 % menos caries con nuestra pasta dental Blanquident. Resultados certificados por laboratorio independiente." En letra chica dice que el grupo de prueba fue de 12 personas. ¿Por qué es problemático este tamaño de muestra?
 
 A) Porque 12 personas no son representativas de ninguna población
-B) Porque con una muestra tan chica, el azar puede producir una mejora del 23 % sin que la pasta tenga ningún efecto real
+B) Porque con una muestra tan chica, el azar puede producir una mejora del 27 % sin que la pasta tenga ningún efecto real
 C) Porque el laboratorio independiente no tenía las credenciales necesarias
 D) Porque 12 personas no pueden generar un porcentaje estadísticamente válido
 
 ---
 
 ### Pregunta 8 (Sección 3.4)
-Pedro y Linda obtuvieron puntajes de CI de 98 y 101 respectivamente. El error probable del test Stanford-Binet es de ±3 puntos. ¿Cuál de las siguientes afirmaciones es correcta?
+Martín y Lucía obtuvieron puntajes de 82 y 85 en una evaluación de desempeño. El margen de error de la prueba es de ±4 puntos. ¿Cuál de las siguientes afirmaciones es correcta?
 
-A) Linda es claramente más inteligente que Pedro
+A) Lucía tiene claramente mejor desempeño que Martín
 B) Ambos están por debajo del promedio
-C) No hay suficiente evidencia para afirmar con certeza que el CI real de Linda sea superior al de Pedro
-D) Pedro tiene un retraso cognitivo leve
+C) Con un margen de error de ±4, los intervalos se solapan y no hay evidencia suficiente para afirmar que Lucía supera a Martín
+D) Martín necesita un plan de mejora urgente
 
 ---
 
@@ -103,7 +103,7 @@ D) La precisión aplica a variables continuas; la exactitud, a discretas
 ---
 
 ### Pregunta 10 (Sección 3.5)
-Un gráfico de barras compara dos valores: \$30 y \$60. En lugar de barras, se usan dos bolsas de dinero, y la de \$60 se dibuja con el doble de altura que la de \$30 (y por lo tanto el doble de ancho y profundidad). ¿Cuál es la relación visual que percibe el lector?
+Un gráfico usa bolsas de cemento para comparar la producción de dos empresas: Empresa A produce 1000 toneladas, Empresa B produce 2000 toneladas. El diseñador dibuja la bolsa de B con el doble de altura que la de A (y por lo tanto el doble de ancho y profundidad). ¿Cuál es la relación visual que percibe el lector?
 
 A) 2 a 1 (la diferencia real)
 B) 4 a 1 (el doble de área)
@@ -123,37 +123,37 @@ D) Nunca es aceptable truncar el eje Y
 ---
 
 ### Pregunta 12 (Sección 3.6)
-Un estudio encuentra que los fumadores obtienen peores calificaciones universitarias que los no fumadores. Un grupo antitabaco concluye: "Fumar te hace menos inteligente." ¿Qué falacia lógica está cometiendo este grupo?
+Un estudio de la Universidad del Valle encuentra que los estudiantes que consumen bebidas energizantes obtienen peores calificaciones. Una campaña publicitaria concluye: "Las bebidas energizantes te hacen menos inteligente." ¿Qué falacia lógica está cometiendo esta campaña?
 
 A) Cifra semiadjunta
-B) *Post hoc ergo propter hoc*
+B) *Post hoc ergo propter hoc* — los datos solo muestran correlación, no causalidad
 C) Sesgo de supervivencia
 D) Falacia del francotirador
 
 ---
 
 ### Pregunta 13 (Sección 3.6)
-Se descubre una alta correlación entre los salarios de ministros presbiterianos en Massachusetts y el precio del ron en La Habana. ¿Cuál es la explicación más probable de esta correlación?
+Un investigador encuentra una altísima correlación entre el precio del cemento en Paraguay y la cantidad de estudiantes universitarios en el país a lo largo de 15 años. ¿Cuál es la explicación más probable?
 
-A) Los ministros invierten sus ahorros en ron cubano
-B) Las destilerías cubanas hacen donaciones a las iglesias de Massachusetts
-C) Ambas variables crecen a lo largo del tiempo por un tercer factor: la inflación mundial
+A) Los universitarios consumen mucho cemento en sus proyectos
+B) Las cementeras becan estudiantes
+C) Ambas variables crecen con el tiempo por un tercer factor: el crecimiento económico general del país
 D) Es una coincidencia sin explicación posible
 
 ---
 
 ### Pregunta 14 (Sección 3.6)
-Un desinfectante anuncia: "Mata 31,108 gérmenes en 11 segundos, probado en laboratorio." ¿Por qué este dato es un ejemplo de cifra semiadjunta?
+Un desinfectante anuncia: "Microkill elimina el 99.9 % de las bacterias en 5 segundos, probado en laboratorio." ¿Por qué este dato es un ejemplo de cifra semiadjunta?
 
 A) Porque los números son inventados
 B) Porque el laboratorio no existía
-C) Porque el dato de laboratorio (gérmenes en tubo de ensayo) no demuestra eficacia en la garganta humana, que es lo que el aviso sugiere
-D) Porque 11 segundos es demasiado poco tiempo para matar gérmenes
+C) Porque el dato de laboratorio (bacterias en superficie controlada) no demuestra eficacia en condiciones reales del hogar, que es lo que el aviso sugiere
+D) Porque 5 segundos es demasiado poco tiempo para desinfectar
 
 ---
 
 ### Pregunta 15 (Sección 3.7)
-Un superintendente escolar implementa bonos para directores cuyas escuelas reduzcan la tasa de deserción. La tasa reportada cae del 30 % al 5 %. Sin embargo, el periodismo de investigación descubre que los directores están reclasificando a los desertores como "transferidos a otra escuela" o "regresaron a su país de origen". ¿Qué fenómeno ilustra este caso?
+Un colegio implementa bonos para directores cuyas escuelas reduzcan la tasa de deserción. La tasa reportada cae del 30 % al 6 %. Sin embargo, una investigación descubre que los directores están reclasificando a los desertores como "transferidos a otra institución". ¿Qué fenómeno ilustra este caso?
 
 A) Sesgo de autoselección
 B) Cherry-picking estadístico
@@ -163,17 +163,17 @@ D) Error de muestreo
 ---
 
 ### Pregunta 16 (Sección 3.7)
-*Avatar* (2009) es frecuentemente citada como "la película más taquillera de la historia" con \$2,900 millones. ¿Cuál es la principal objeción estadística a esta afirmación?
+Una cadena de cines anuncia que "Tormenta de Verano" es "la película más taquillera de nuestra historia" con Gs. 8,500 millones recaudados. Sin embargo, "La Frontera" (1985) recaudó Gs. 120 millones en su momento. ¿Cuál es la principal objeción estadística a comparar ambas?
 
-A) Los datos de recaudación de 2009 no son confiables
-B) No se ajustó por inflación: una entrada de cine en 2009 era mucho más cara que en 1939, por lo que *Lo que el viento se llevó* recaudó más en términos reales
-C) No se contaron las ventas de DVD
-D) La población mundial era menor en 2009 que en décadas anteriores
+A) Los datos de 1985 no son confiables
+B) No se ajustó por inflación: Gs. 120 millones de 1985 equivalen a mucho más en guaraníes actuales
+C) No se contaron las ventas de alquiler en video
+D) La población del país era menor en 1985
 
 ---
 
 ### Pregunta 17 (Sección 3.8)
-Las 5 preguntas de Huff para defenderse de una estadística son: ¿quién lo dice?, ¿cómo lo sabe?, ¿qué falta?, ¿cambiaron de tema? y ¿tiene sentido? ¿Cuál de estas preguntas está diseñada específicamente para detectar cifras semiadjuntas y falacias post hoc?
+Las 5 preguntas para defenderse de una estadística son: ¿quién lo dice?, ¿cómo lo sabe?, ¿qué falta?, ¿cambiaron de tema? y ¿tiene sentido? ¿Cuál de estas preguntas está diseñada específicamente para detectar cifras semiadjuntas y falacias post hoc?
 
 A) ¿Quién lo dice?
 B) ¿Cómo lo sabe?
@@ -183,17 +183,17 @@ D) ¿Cambiaron de tema?
 ---
 
 ### Pregunta 18 (Sección 3.8)
-Una encuesta dice: "El 73 % de los empleados apoya la nueva política". La letra chica revela que la tasa de respuesta fue del 18 %. Aplicando las 5 preguntas de Huff, ¿qué es lo más crítico que falta en esta estadística?
+La empresa TechNova publica: "El 78 % de los empleados apoya la nueva política de trabajo." La letra chica revela que la tasa de respuesta fue del 15 %. ¿Qué es lo más crítico que falta en esta estadística?
 
 A) La medida de dispersión
-B) La información sobre los que no respondieron — si difieren sistemáticamente de los que respondieron, el "73 %" representa al 13 % del total
+B) La información sobre los que no respondieron: si difieren de los que respondieron, el "78 %" representa solo al 12 % del total
 C) El ajuste por inflación
 D) El margen de error del muestreo
 
 ---
 
 ### Pregunta 19 (Sección 3.8)
-¿Por qué Huff recomienda aplicar las 5 preguntas también al propio trabajo del analista antes de publicarlo?
+¿Por qué se recomienda aplicar las 5 preguntas también al propio trabajo del analista antes de publicarlo?
 
 A) Para detectar errores de cálculo en las fórmulas
 B) Para verificar que los datos fueron recolectados con el presupuesto adecuado
@@ -203,7 +203,7 @@ D) Porque las 5 preguntas reemplazan la necesidad de pruebas estadísticas forma
 ---
 
 ### Pregunta 20 (Sección 3.7)
-El ranking de universidades de *U.S. News & World Report* asigna un peso del 15 % a la "selectividad estudiantil" y un 20 % a la "reputación académica" (basada en encuestas a otras universidades). ¿Cuál es la crítica principal desde el punto de vista del escepticismo estadístico?
+El Ranking Nacional Universitario asigna un peso del 40 % a la "reputación académica" (basada en encuestas a profesores de otras universidades) y un 10 % a la "tasa de empleabilidad de egresados". ¿Cuál es la crítica principal desde el punto de vista del escepticismo estadístico?
 
 A) Las universidades privadas siempre salen mejor rankeadas que las públicas
 B) Los pesos asignados a cada indicador son decisiones humanas arbitrarias que se presentan como si fueran objetivas porque el resultado final es un número
